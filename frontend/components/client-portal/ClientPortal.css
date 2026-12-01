@@ -28,8 +28,24 @@
   height: 100dvh;
 }
 
-.client-portal-shell::before {
+.client-portal-shell,
+.cp-screen {
+  background: #000704 !important;
+}
+
+.client-portal-shell::before,
+.cp-screen::before {
   background-image: url("/client-design/banner1.png") !important;
+  opacity: 0.95 !important;
+  filter: brightness(0.92) contrast(1.06) saturate(1.1) !important;
+}
+
+.client-portal-shell::after,
+.cp-screen::after {
+  background:
+    radial-gradient(circle at 50% 35%, rgba(77, 255, 160, 0.06), transparent 55%),
+    radial-gradient(circle at 50% 50%, rgba(0, 14, 8, 0.22), rgba(0, 7, 4, 0.65)),
+    linear-gradient(180deg, rgba(0, 10, 6, 0.16) 0%, rgba(0, 7, 4, 0.56) 100%) !important;
 }
 
 .client-dashboard-project h1,

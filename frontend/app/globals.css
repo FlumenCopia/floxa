@@ -85,7 +85,7 @@ textarea {
 .shell {
   position: relative;
   isolation: isolate;
-  background: #000704;
+  background: #f3f6f4;
   overflow-x: hidden;
 }
 
@@ -102,10 +102,10 @@ textarea {
   height: 100vh;
   margin: 0;
   z-index: -2;
-  background: url("/client-design/banner1.png") center / cover no-repeat;
+  background: url("/client-design/banner-white.jpg") center / cover no-repeat;
   background-attachment: fixed;
-  opacity: 0.95;
-  filter: brightness(1.1) contrast(1.12) saturate(1.2);
+  opacity: 1;
+  filter: contrast(1.03);
   pointer-events: none;
 }
 
@@ -118,10 +118,7 @@ textarea {
   position: fixed;
   inset: 0;
   z-index: -1;
-  background:
-    radial-gradient(circle at 50% 35%, rgba(77, 255, 160, 0.12), transparent 55%),
-    radial-gradient(circle at 50% 50%, rgba(0, 15, 8, 0.12), rgba(0, 7, 4, 0.55)),
-    linear-gradient(180deg, rgba(0, 10, 6, 0.08) 0%, rgba(0, 7, 4, 0.48) 100%);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.04) 0%, rgba(242, 246, 244, 0.14) 100%);
   pointer-events: none;
 }
 
@@ -157,11 +154,11 @@ textarea {
   border-left: none;
   border-right: none;
   border-radius: 44px;
-  background: linear-gradient(135deg, rgba(255, 255, 255, 0.05) 0%, rgba(255, 255, 255, 0.01) 40%), rgba(0, 0, 0, 0.35);
-  backdrop-filter: blur(28px) saturate(130%) brightness(0.96);
-  -webkit-backdrop-filter: blur(28px) saturate(130%) brightness(0.96);
+  background: linear-gradient(135deg, rgba(8, 28, 19, 0.95) 0%, rgba(4, 18, 12, 0.96) 100%);
+  backdrop-filter: blur(24px) saturate(140%);
+  -webkit-backdrop-filter: blur(24px) saturate(140%);
   box-shadow:
-    0 40px 100px rgba(0, 0, 0, 0.7),
+    0 32px 80px rgba(0, 0, 0, 0.28),
     inset 0 1px 1px rgba(255, 255, 255, 0.18),
     inset 0 -1px 1px rgba(0, 0, 0, 0.5);
   transition:
@@ -748,9 +745,9 @@ textarea {
 .sidebar {
   width: var(--sidebar);
   flex-shrink: 0;
-  background: rgba(2, 14, 9, 0.32);
-  backdrop-filter: blur(28px) saturate(160%) brightness(1.1);
-  -webkit-backdrop-filter: blur(28px) saturate(160%) brightness(1.1);
+  background: rgba(4, 18, 12, 0.92);
+  backdrop-filter: blur(28px) saturate(160%);
+  -webkit-backdrop-filter: blur(28px) saturate(160%);
   border-right: 1px solid rgba(255, 255, 255, 0.12);
   display: flex;
   flex-direction: column;
@@ -1035,9 +1032,9 @@ textarea {
 
 .topbar {
   height: var(--topbar);
-  background: rgba(4, 18, 12, 0.42);
-  backdrop-filter: blur(28px) saturate(150%) brightness(1.06);
-  -webkit-backdrop-filter: blur(28px) saturate(150%) brightness(1.06);
+  background: rgba(4, 18, 12, 0.88);
+  backdrop-filter: blur(28px) saturate(150%);
+  -webkit-backdrop-filter: blur(28px) saturate(150%);
   border-bottom: 1px solid rgba(255, 255, 255, 0.09);
   display: flex;
   align-items: center;
@@ -1591,14 +1588,14 @@ textarea {
   position: relative;
   overflow: hidden;
   min-height: 132px;
-  background: linear-gradient(135deg, rgba(77, 255, 160, 0.05) 0%, rgba(255, 255, 255, 0.01) 40%), rgba(6, 22, 15, 0.72);
-  backdrop-filter: blur(24px) saturate(160%);
-  -webkit-backdrop-filter: blur(24px) saturate(160%);
+  background: linear-gradient(135deg, rgba(8, 28, 19, 0.96) 0%, rgba(4, 18, 12, 0.98) 100%);
+  backdrop-filter: blur(20px) saturate(140%);
+  -webkit-backdrop-filter: blur(20px) saturate(140%);
   border: 1px solid rgba(77, 255, 160, 0.2);
   border-radius: 0;
   padding: 18px 20px 17px;
   box-shadow:
-    0 20px 48px rgba(0, 0, 0, 0.5),
+    0 18px 40px rgba(0, 0, 0, 0.24),
     0 0 24px rgba(77, 255, 160, 0.06),
     inset 0 1px 1px rgba(77, 255, 160, 0.12),
     inset 0 -1px 2px rgba(0, 0, 0, 0.4);
@@ -1683,14 +1680,14 @@ textarea {
 .card {
   position: relative;
   overflow: hidden;
-  background: linear-gradient(135deg, rgba(77, 255, 160, 0.05) 0%, rgba(255, 255, 255, 0.01) 40%), rgba(6, 22, 15, 0.72);
-  backdrop-filter: blur(24px) saturate(160%);
-  -webkit-backdrop-filter: blur(24px) saturate(160%);
+  background: linear-gradient(135deg, rgba(8, 28, 19, 0.96) 0%, rgba(4, 18, 12, 0.98) 100%);
+  backdrop-filter: blur(20px) saturate(140%);
+  -webkit-backdrop-filter: blur(20px) saturate(140%);
   border: 1px solid rgba(77, 255, 160, 0.2);
   border-radius: 0;
   padding: 18px;
   box-shadow:
-    0 20px 50px rgba(0, 0, 0, 0.5),
+    0 18px 40px rgba(0, 0, 0, 0.24),
     0 0 24px rgba(77, 255, 160, 0.06),
     inset 0 1px 1px rgba(77, 255, 160, 0.12),
     inset 0 -1px 2px rgba(0, 0, 0, 0.4);
@@ -1707,14 +1704,14 @@ textarea {
 .settings-card {
   position: relative;
   overflow: hidden;
-  background: linear-gradient(135deg, rgba(77, 255, 160, 0.05) 0%, rgba(255, 255, 255, 0.01) 40%), rgba(6, 22, 15, 0.72) !important;
-  backdrop-filter: blur(24px) saturate(160%);
-  -webkit-backdrop-filter: blur(24px) saturate(160%);
+  background: linear-gradient(135deg, rgba(8, 28, 19, 0.96) 0%, rgba(4, 18, 12, 0.98) 100%) !important;
+  backdrop-filter: blur(20px) saturate(140%);
+  -webkit-backdrop-filter: blur(20px) saturate(140%);
   border: 1px solid rgba(77, 255, 160, 0.2) !important;
   border-radius: 5px !important;
   padding: 24px 28px;
   box-shadow:
-    0 20px 50px rgba(0, 0, 0, 0.5),
+    0 18px 40px rgba(0, 0, 0, 0.24),
     0 0 24px rgba(77, 255, 160, 0.06),
     inset 0 1px 1px rgba(77, 255, 160, 0.12),
     inset 0 -1px 2px rgba(0, 0, 0, 0.4) !important;
@@ -1735,15 +1732,15 @@ textarea {
 
 .dashboard-card {
   position: relative;
-  background: linear-gradient(145deg, rgba(77, 255, 160, 0.16) 0%, rgba(14, 52, 32, 0.72) 45%, rgba(4, 20, 12, 0.85) 100%);
-  backdrop-filter: blur(28px) saturate(160%) brightness(1.1);
-  -webkit-backdrop-filter: blur(28px) saturate(160%) brightness(1.1);
+  background: linear-gradient(145deg, rgba(8, 28, 19, 0.96) 0%, rgba(4, 18, 12, 0.98) 100%);
+  backdrop-filter: blur(20px) saturate(140%);
+  -webkit-backdrop-filter: blur(20px) saturate(140%);
   border: 1px solid rgba(77, 255, 160, 0.28);
   border-radius: 0;
   padding: 0;
   overflow: hidden;
   box-shadow:
-    0 20px 50px rgba(0, 0, 0, 0.5),
+    0 18px 40px rgba(0, 0, 0, 0.24),
     0 0 24px rgba(77, 255, 160, 0.06),
     inset 0 1px 1px rgba(77, 255, 160, 0.12),
     inset 0 -1px 2px rgba(0, 0, 0, 0.4);
@@ -1786,7 +1783,7 @@ textarea {
 .card2 {
   position: relative;
   overflow: hidden;
-  background: linear-gradient(135deg, rgba(255, 255, 255, 0.09) 0%, rgba(255, 255, 255, 0.02) 40%), rgba(16, 32, 46, 0.62);
+  background: linear-gradient(135deg, rgba(8, 28, 19, 0.94) 0%, rgba(4, 18, 12, 0.96) 100%);
   backdrop-filter: blur(18px);
   -webkit-backdrop-filter: blur(18px);
   border: 1px solid rgba(255, 255, 255, 0.15);
@@ -1894,7 +1891,7 @@ textarea {
 }
 
 .dash-table thead {
-  background: rgba(14, 52, 32, 0.65);
+  background: rgba(12, 44, 28, 0.94);
   border-bottom: 1px solid rgba(77, 255, 160, 0.25);
 }
 
@@ -2082,7 +2079,7 @@ textarea {
   margin: 0;
   font-size: 19px;
   font-weight: 700;
-  color: #f5f8f3;
+  color: #082417;
 }
 
 .project-page-actions {
@@ -2119,6 +2116,9 @@ textarea {
   justify-content: space-between;
   border-radius: 10px;
   padding: 0 14px;
+  background: rgba(6, 22, 15, 0.9);
+  color: #f4f8f2;
+  border-color: rgba(77, 255, 160, 0.25);
 }
 
 .project-filter-caret {
@@ -2177,12 +2177,19 @@ textarea {
   border-radius: 10px;
   padding: 0 18px;
   font-weight: 600;
+  background: rgba(6, 22, 15, 0.92);
+  color: #ffffff;
+  border-color: rgba(77, 255, 160, 0.35);
 }
 
 .project-wizard-shell {
   width: min(100%, 700px);
   margin: 0 auto;
-  padding: 8px 0 24px;
+  padding: 24px 28px;
+  background: rgba(6, 22, 15, 0.92);
+  border: 1px solid rgba(77, 255, 160, 0.22);
+  border-radius: 16px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.24);
 }
 
 .project-wizard-eyebrow {
@@ -2392,9 +2399,9 @@ textarea {
 .project-table-card {
   position: relative;
   overflow: hidden;
-  background: linear-gradient(145deg, rgba(77, 255, 160, 0.16) 0%, rgba(14, 52, 32, 0.72) 45%, rgba(4, 20, 12, 0.85) 100%);
-  backdrop-filter: blur(28px) saturate(160%) brightness(1.1);
-  -webkit-backdrop-filter: blur(28px) saturate(160%) brightness(1.1);
+  background: linear-gradient(145deg, rgba(16, 56, 35, 0.9) 0%, rgba(10, 38, 24, 0.92) 45%, rgba(4, 20, 12, 0.95) 100%);
+  backdrop-filter: blur(28px) saturate(160%);
+  -webkit-backdrop-filter: blur(28px) saturate(160%);
   border: 1px solid rgba(77, 255, 160, 0.28);
   border-radius: 0;
   box-shadow:
@@ -2413,7 +2420,7 @@ textarea {
 }
 
 .project-table thead {
-  background: rgba(14, 52, 32, 0.65);
+  background: rgba(12, 44, 28, 0.94);
   border-bottom: 1px solid rgba(77, 255, 160, 0.25);
 }
 
@@ -2535,14 +2542,14 @@ textarea {
 .discovery-card {
   position: relative;
   overflow: hidden;
-  background: linear-gradient(135deg, rgba(255, 255, 255, 0.08) 0%, rgba(255, 255, 255, 0.02) 40%), rgba(10, 22, 34, 0.52);
+  background: linear-gradient(135deg, rgba(77, 255, 160, 0.08) 0%, rgba(255, 255, 255, 0.02) 40%), rgba(6, 22, 15, 0.9);
   backdrop-filter: blur(20px) saturate(160%);
   -webkit-backdrop-filter: blur(20px) saturate(160%);
-  border: 1px solid rgba(255, 255, 255, 0.16);
+  border: 1px solid rgba(77, 255, 160, 0.2);
   border-radius: 16px;
   box-shadow:
-    0 20px 48px rgba(0, 0, 0, 0.45),
-    inset 0 1px 1px rgba(255, 255, 255, 0.28),
+    0 18px 40px rgba(0, 0, 0, 0.24),
+    inset 0 1px 1px rgba(77, 255, 160, 0.14),
     inset 0 -1px 2px rgba(0, 0, 0, 0.4);
 }
 
@@ -2675,8 +2682,10 @@ textarea {
   scroll-behavior: smooth;
   scrollbar-width: none;
   -ms-overflow-style: none;
-  padding: 4px 0 6px;
-  border-bottom: 1px solid rgba(77, 255, 160, 0.1);
+  padding: 6px 10px;
+  border: 1px solid rgba(77, 255, 160, 0.18);
+  border-radius: 12px;
+  background: rgba(5, 22, 14, 0.9);
   cursor: grab;
   user-select: none;
 }
@@ -4859,7 +4868,7 @@ textarea {
 }
 
 .ai-suite-kicker {
-  color: #5f8676;
+  color: #2f5c47;
   font-size: 11px;
   letter-spacing: 0.22em;
   text-transform: uppercase;
@@ -4868,7 +4877,7 @@ textarea {
 
 .ai-suite-title {
   margin: 6px 0 0;
-  color: #f4f8f2;
+  color: #082417;
   font-size: 20px;
   font-weight: 700;
   letter-spacing: -0.01em;
@@ -4881,7 +4890,7 @@ textarea {
 }
 
 .ai-suite-project-label {
-  color: #709382;
+  color: #2f5c47;
   font-size: 10px;
   text-transform: uppercase;
   letter-spacing: 0.14em;
@@ -4925,14 +4934,14 @@ textarea {
 .ai-suite-card {
   position: relative;
   overflow: hidden;
-  background: linear-gradient(135deg, rgba(255, 255, 255, 0.08) 0%, rgba(255, 255, 255, 0.02) 40%), rgba(10, 22, 34, 0.52);
+  background: linear-gradient(135deg, rgba(77, 255, 160, 0.08) 0%, rgba(255, 255, 255, 0.02) 40%), rgba(6, 22, 15, 0.9);
   backdrop-filter: blur(20px) saturate(160%);
   -webkit-backdrop-filter: blur(20px) saturate(160%);
-  border: 1px solid rgba(255, 255, 255, 0.16);
+  border: 1px solid rgba(77, 255, 160, 0.2);
   border-radius: 18px;
   box-shadow:
-    0 20px 48px rgba(0, 0, 0, 0.45),
-    inset 0 1px 1px rgba(255, 255, 255, 0.28),
+    0 18px 40px rgba(0, 0, 0, 0.24),
+    inset 0 1px 1px rgba(77, 255, 160, 0.14),
     inset 0 -1px 2px rgba(0, 0, 0, 0.4);
   transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
 }
@@ -5965,7 +5974,7 @@ textarea {
 
 .analytics-title {
   margin: 4px 0 0;
-  color: #f4f8f2;
+  color: #082417;
   font-size: 16px;
   font-weight: 700;
 }
@@ -5977,7 +5986,7 @@ textarea {
 .analytics-subtitle {
   max-width: 620px;
   margin: 4px 0 0;
-  color: #8fb3a3;
+  color: #2f5c47;
   font-size: 11px;
   line-height: 1.5;
 }
@@ -5989,7 +5998,7 @@ textarea {
 }
 
 .analytics-range-label {
-  color: #709382;
+  color: #2f5c47;
   font-size: 9px;
   text-transform: uppercase;
   letter-spacing: 0.14em;
@@ -6010,14 +6019,14 @@ textarea {
 .analytics-card {
   position: relative;
   overflow: hidden;
-  background: linear-gradient(135deg, rgba(255, 255, 255, 0.08) 0%, rgba(255, 255, 255, 0.02) 40%), rgba(10, 22, 34, 0.52);
+  background: linear-gradient(135deg, rgba(77, 255, 160, 0.08) 0%, rgba(255, 255, 255, 0.02) 40%), rgba(6, 22, 15, 0.9);
   backdrop-filter: blur(20px) saturate(160%);
   -webkit-backdrop-filter: blur(20px) saturate(160%);
-  border: 1px solid rgba(255, 255, 255, 0.16);
+  border: 1px solid rgba(77, 255, 160, 0.2);
   border-radius: 18px;
   box-shadow:
-    0 20px 48px rgba(0, 0, 0, 0.45),
-    inset 0 1px 1px rgba(255, 255, 255, 0.28),
+    0 18px 40px rgba(0, 0, 0, 0.24),
+    inset 0 1px 1px rgba(77, 255, 160, 0.14),
     inset 0 -1px 2px rgba(0, 0, 0, 0.4);
   transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
 }
@@ -8692,7 +8701,7 @@ textarea {
   margin: 0 0 22px;
   font-size: 24px;
   font-weight: 700;
-  color: #f5f8f3;
+  color: #082417;
   line-height: 1.15;
 }
 
@@ -8707,7 +8716,11 @@ textarea {
   display: flex;
   flex-direction: column;
   gap: 8px;
-  padding-top: 1px;
+  padding: 8px;
+  border-radius: 12px;
+  background: rgba(5, 22, 14, 0.9);
+  border: 1px solid rgba(77, 255, 160, 0.18);
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.18);
 }
 
 .settings-nav-item {
@@ -8992,8 +9005,7 @@ textarea {
     display: flex;
     flex-direction: row;
     gap: 10px;
-    padding-top: 0;
-    padding-bottom: 2px;
+    padding: 6px 8px;
     overflow-x: auto;
     overflow-y: hidden;
     scrollbar-width: none;
@@ -9686,13 +9698,13 @@ section:not(.client-welcome-stage)::after,
 [class*="card-"]:not(.login-card):not(.client-welcome-glass):not(.airbrush-tooltip-card):not(.airbrush-tooltip-popover):not([class*="head"]):not([class*="header"]):not([class*="title"]):not([class*="action"]):not([class*="body"]):not([class*="meta"]):not([class*="footer"]):not([class*="icon"]):not([class*="top"]):not([class*="bottom"]):not([class*="inner"]):not([class*="arrow"]):not([class*="number"]):not([class*="close"]):not([class*="btn"]):not([class*="button"]) {
   border-radius: 5px !important;
   border: 1px solid rgba(77, 255, 160, 0.28) !important;
-  background: linear-gradient(145deg, rgba(77, 255, 160, 0.16) 0%, rgba(14, 52, 32, 0.72) 45%, rgba(4, 20, 12, 0.85) 100%) !important;
-  backdrop-filter: blur(28px) saturate(160%) brightness(1.1) !important;
-  -webkit-backdrop-filter: blur(28px) saturate(160%) brightness(1.1) !important;
+  background: linear-gradient(145deg, rgba(7, 26, 17, 0.96) 0%, rgba(5, 20, 13, 0.97) 50%, rgba(3, 14, 9, 0.98) 100%) !important;
+  backdrop-filter: blur(20px) saturate(140%) !important;
+  -webkit-backdrop-filter: blur(20px) saturate(140%) !important;
   box-shadow:
-    0 20px 50px rgba(0, 0, 0, 0.45),
-    0 0 30px rgba(77, 255, 160, 0.12),
-    inset 0 1px 1px rgba(77, 255, 160, 0.25),
+    0 16px 36px rgba(0, 0, 0, 0.24),
+    0 0 20px rgba(77, 255, 160, 0.08),
+    inset 0 1px 1px rgba(77, 255, 160, 0.16),
     inset 0 -1px 2px rgba(0, 0, 0, 0.35) !important;
 }
 
@@ -10527,7 +10539,7 @@ input[type="file"]:hover::-webkit-file-upload-button {
   display: flex;
   align-items: center;
   gap: 16px;
-  background: linear-gradient(135deg, rgba(77, 255, 160, 0.08) 0%, rgba(13, 26, 20, 0.95) 100%);
+  background: linear-gradient(135deg, rgba(8, 28, 19, 0.96) 0%, rgba(4, 18, 12, 0.98) 100%);
   border: 1px solid rgba(77, 255, 160, 0.35);
   box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4), inset 0 0 16px rgba(77, 255, 160, 0.05);
   border-radius: 12px;
@@ -10819,13 +10831,13 @@ body.screenshot-shield-active > *:not(.floxa-screenshot-shield) {
   gap: 14px;
   padding: 12px 16px;
   border-radius: 16px;
-  background: linear-gradient(135deg, rgba(77, 255, 160, 0.08) 0%, rgba(4, 18, 12, 0.96) 100%);
+  background: linear-gradient(135deg, rgba(6, 24, 16, 0.97) 0%, rgba(3, 14, 9, 0.98) 100%);
   border: 1px solid rgba(77, 255, 160, 0.28);
   backdrop-filter: blur(18px);
   -webkit-backdrop-filter: blur(18px);
   box-shadow:
-    0 16px 40px rgba(0, 7, 4, 0.8),
-    0 0 24px rgba(77, 255, 160, 0.12),
+    0 14px 32px rgba(0, 0, 0, 0.28),
+    0 0 20px rgba(77, 255, 160, 0.1),
     inset 0 1px 1px rgba(255, 255, 255, 0.12);
   animation: floxaPwaSlideUp 0.3s cubic-bezier(0.16, 1, 0.3, 1);
   max-width: 400px;
@@ -11602,7 +11614,7 @@ body.screenshot-shield-active > *:not(.floxa-screenshot-shield) {
   align-items: center;
   justify-content: center;
   margin-top: 16px;
-  background: linear-gradient(145deg, rgba(255, 255, 255, 0.04) 0%, rgba(255, 255, 255, 0.01) 100%), rgba(2, 20, 12, 0.65);
+  background: linear-gradient(145deg, rgba(6, 24, 16, 0.96) 0%, rgba(3, 14, 9, 0.98) 100%);
 }
 
 .discovery-empty-icon-wrap {
