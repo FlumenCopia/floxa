@@ -336,10 +336,10 @@
   align-items: center;
   gap: 5px;
   padding: 5px 10px;
-  background: rgba(77, 255, 160, 0.08);
-  border: 1px solid rgba(77, 255, 160, 0.22);
+  background: rgba(5, 150, 105, 0.10);
+  border: 1px solid rgba(5, 150, 105, 0.28);
   border-radius: 6px;
-  color: #4dffa0;
+  color: #065f46;
   font-size: 12px;
   font-weight: 600;
   cursor: pointer;
@@ -348,8 +348,9 @@
 }
 
 .tour-nav-btn:hover {
-  background: rgba(77, 255, 160, 0.16);
-  border-color: #4dffa0;
+  background: rgba(5, 150, 105, 0.18);
+  border-color: #059669;
+  color: #044e3a;
 }
 
 @keyframes floxaFadeIn {

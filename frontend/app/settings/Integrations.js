@@ -172,9 +172,10 @@ export default function Integrations() {
                   fontSize: 12,
                   padding: "3px 10px",
                   borderRadius: 12,
-                  background: razorpayConfigured && razorpayKeyId ? "rgba(77, 255, 160, 0.12)" : "rgba(255, 255, 255, 0.06)",
-                  color: razorpayConfigured && razorpayKeyId ? "#4DFFA0" : "#94A3B8",
-                  border: razorpayConfigured && razorpayKeyId ? "1px solid rgba(77, 255, 160, 0.25)" : "1px solid rgba(255, 255, 255, 0.1)",
+                  background: razorpayConfigured && razorpayKeyId ? "rgba(5, 150, 105, 0.12)" : "rgba(11, 51, 32, 0.06)",
+                  color: razorpayConfigured && razorpayKeyId ? "#065f46" : "#466556",
+                  border: razorpayConfigured && razorpayKeyId ? "1px solid rgba(5, 150, 105, 0.25)" : "1px solid rgba(11, 51, 32, 0.12)",
+                  fontWeight: 600,
                 }}
               >
                 <span
@@ -182,7 +183,7 @@ export default function Integrations() {
                     width: 6,
                     height: 6,
                     borderRadius: "50%",
-                    background: razorpayConfigured && razorpayKeyId ? "#4DFFA0" : "#94A3B8",
+                    background: razorpayConfigured && razorpayKeyId ? "#059669" : "#64748b",
                   }}
                 />
                 {razorpayConfigured && razorpayKeyId ? "Configured" : "Not configured"}
@@ -196,9 +197,9 @@ export default function Integrations() {
                   fontSize: 12,
                   padding: "4px 10px",
                   height: "auto",
-                  background: "rgba(255, 255, 255, 0.08)",
-                  border: "1px solid rgba(255, 255, 255, 0.15)",
-                  color: "#cbd5e1",
+                  background: "rgba(11, 51, 32, 0.06)",
+                  border: "1px solid rgba(11, 51, 32, 0.16)",
+                  color: "#163628",
                   borderRadius: 6,
                   cursor: "pointer",
                 }}
@@ -252,7 +253,7 @@ export default function Integrations() {
                     transform: "translateY(-50%)",
                     background: "none",
                     border: "none",
-                    color: "#7ba595",
+                    color: "#466556",
                     cursor: "pointer",
                     padding: 0,
                     display: "flex",
@@ -297,7 +298,7 @@ export default function Integrations() {
                   transform: "translateY(-50%)",
                   background: "none",
                   border: "none",
-                  color: "#7ba595",
+                  color: "#466556",
                   cursor: "pointer",
                   padding: 0,
                   display: "flex",
@@ -312,14 +313,14 @@ export default function Integrations() {
           </div>
 
           {(razorpayKeyId || razorpayKeySecret) && (
-            <div style={{ marginTop: 14, paddingTop: 12, borderTop: "1px solid rgba(255, 255, 255, 0.06)" }}>
+            <div style={{ marginTop: 14, paddingTop: 12, borderTop: "1px solid rgba(11, 51, 32, 0.1)" }}>
               <button
                 type="button"
                 onClick={handleClearRazorpay}
                 style={{
                   background: "none",
                   border: "none",
-                  color: "#94a3b8",
+                  color: "#466556",
                   fontSize: 12,
                   cursor: "pointer",
                   padding: 0,
@@ -353,9 +354,10 @@ export default function Integrations() {
                   fontSize: 12,
                   padding: "3px 10px",
                   borderRadius: 12,
-                  background: geminiConfigured ? "rgba(77, 255, 160, 0.12)" : "rgba(255, 255, 255, 0.06)",
-                  color: geminiConfigured ? "#4DFFA0" : "#94A3B8",
-                  border: geminiConfigured ? "1px solid rgba(77, 255, 160, 0.25)" : "1px solid rgba(255, 255, 255, 0.1)",
+                  background: geminiConfigured ? "rgba(5, 150, 105, 0.12)" : "rgba(11, 51, 32, 0.06)",
+                  color: geminiConfigured ? "#065f46" : "#466556",
+                  border: geminiConfigured ? "1px solid rgba(5, 150, 105, 0.25)" : "1px solid rgba(11, 51, 32, 0.12)",
+                  fontWeight: 600,
                 }}
               >
                 <span
@@ -363,7 +365,7 @@ export default function Integrations() {
                     width: 6,
                     height: 6,
                     borderRadius: "50%",
-                    background: geminiConfigured ? "#4DFFA0" : "#94A3B8",
+                    background: geminiConfigured ? "#059669" : "#64748b",
                   }}
                 />
                 {geminiConfigured ? "Configured" : "Not configured"}
@@ -377,9 +379,9 @@ export default function Integrations() {
                   fontSize: 12,
                   padding: "4px 10px",
                   height: "auto",
-                  background: "rgba(255, 255, 255, 0.08)",
-                  border: "1px solid rgba(255, 255, 255, 0.15)",
-                  color: "#cbd5e1",
+                  background: "rgba(11, 51, 32, 0.06)",
+                  border: "1px solid rgba(11, 51, 32, 0.16)",
+                  color: "#163628",
                   borderRadius: 6,
                   cursor: "pointer",
                 }}
@@ -415,7 +417,7 @@ export default function Integrations() {
                   transform: "translateY(-50%)",
                   background: "none",
                   border: "none",
-                  color: "#7ba595",
+                  color: "#466556",
                   cursor: "pointer",
                   padding: 0,
                   display: "flex",
@@ -434,14 +436,14 @@ export default function Integrations() {
           </div>
 
           {geminiApiKey && (
-            <div style={{ marginTop: 14, paddingTop: 12, borderTop: "1px solid rgba(255, 255, 255, 0.06)" }}>
+            <div style={{ marginTop: 14, paddingTop: 12, borderTop: "1px solid rgba(11, 51, 32, 0.1)" }}>
               <button
                 type="button"
                 onClick={handleClearGemini}
                 style={{
                   background: "none",
                   border: "none",
-                  color: "#94a3b8",
+                  color: "#466556",
                   fontSize: 12,
                   cursor: "pointer",
                   padding: 0,

@@ -355,9 +355,9 @@ export default function AiSuite() {
                     gap: "6px",
                     padding: "3px 10px",
                     borderRadius: "100px",
-                    background: "rgba(56, 189, 248, 0.12)",
-                    border: "1px solid rgba(56, 189, 248, 0.3)",
-                    color: "#38bdf8",
+                    background: "rgba(2, 132, 199, 0.12)",
+                    border: "1px solid rgba(2, 132, 199, 0.3)",
+                    color: "#0369a1",
                     fontSize: "11px",
                     fontWeight: 600,
                     letterSpacing: "0.02em",
@@ -430,11 +430,11 @@ export default function AiSuite() {
                     tool.isActive
                       ? {
                           borderColor: isLocked
-                            ? "rgba(248, 113, 113, 0.35)"
-                            : "rgba(56, 189, 248, 0.35)",
-                          boxShadow: tool.isActive ? "0 4px 20px rgba(0, 0, 0, 0.2)" : undefined,
+                            ? "rgba(220, 38, 38, 0.38)"
+                            : "rgba(5, 150, 105, 0.38)",
+                          boxShadow: tool.isActive ? "0 8px 24px rgba(8, 36, 23, 0.08)" : undefined,
                         }
-                      : { opacity: 0.85 }
+                      : { opacity: 0.9 }
                   }
                 >
                   <div className="ai-suite-tool-top">
@@ -446,9 +446,9 @@ export default function AiSuite() {
                       style={
                         tool.isActive
                           ? {
-                              background: "rgba(56, 189, 248, 0.15)",
-                              color: "#38bdf8",
-                              border: "1px solid rgba(56, 189, 248, 0.3)",
+                              background: "rgba(2, 132, 199, 0.12)",
+                              color: "#0369a1",
+                              border: "1px solid rgba(2, 132, 199, 0.3)",
                             }
                           : undefined
                       }
@@ -467,7 +467,7 @@ export default function AiSuite() {
                         <span
                           className="ai-suite-tool-runs"
                           style={{
-                            color: isLocked ? "#f87171" : "#34d399",
+                            color: isLocked ? "#dc2626" : "#059669",
                             fontWeight: 600,
                           }}
                         >
@@ -489,9 +489,9 @@ export default function AiSuite() {
                           setUpgradeModalOpen(true);
                         }}
                         style={{
-                          borderColor: "rgba(245, 158, 11, 0.5)",
-                          color: "#fbbf24",
-                          background: "rgba(245, 158, 11, 0.1)",
+                          borderColor: "rgba(217, 119, 6, 0.45)",
+                          color: "#b45309",
+                          background: "rgba(245, 158, 11, 0.12)",
                           display: "inline-flex",
                           alignItems: "center",
                           gap: "6px",
@@ -531,11 +531,11 @@ export default function AiSuite() {
                   type="button"
                   onClick={handleCopyOutput}
                   style={{
-                    background: "rgba(255, 255, 255, 0.06)",
-                    border: "1px solid rgba(255, 255, 255, 0.12)",
+                    background: "rgba(8, 36, 23, 0.05)",
+                    border: "1px solid rgba(8, 36, 23, 0.16)",
                     borderRadius: "8px",
                     padding: "6px 14px",
-                    color: copied ? "#34d399" : "#cbd5e1",
+                    color: copied ? "#059669" : "#082417",
                     fontSize: "12px",
                     cursor: "pointer",
                     display: "inline-flex",

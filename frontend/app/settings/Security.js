@@ -85,7 +85,7 @@ export default function Security() {
       {/* Change Password Card */}
       <div className="card settings-card mb-3">
         <div style={{ display: "flex", alignItems: "center", gap: "8px", marginBottom: "4px" }}>
-          <KeyRound size={18} color="#4dffa0" />
+          <KeyRound size={18} color="#059669" />
           <div className="font-6 settings-card-title" style={{ margin: 0 }}>Change Password</div>
         </div>
         <div className="text-xs text-muted mb-3">
@@ -94,9 +94,9 @@ export default function Security() {
 
         {errorMsg ? (
           <div style={{
-            backgroundColor: "rgba(255, 107, 107, 0.12)",
-            border: "1px solid rgba(255, 107, 107, 0.25)",
-            color: "#ff6b6b",
+            backgroundColor: "rgba(220, 38, 38, 0.08)",
+            border: "1px solid rgba(220, 38, 38, 0.28)",
+            color: "#dc2626",
             padding: "10px 14px",
             borderRadius: "6px",
             marginBottom: "14px",
@@ -108,9 +108,9 @@ export default function Security() {
 
         {successMsg ? (
           <div style={{
-            backgroundColor: "rgba(77, 255, 160, 0.1)",
-            border: "1px solid rgba(77, 255, 160, 0.3)",
-            color: "#4dffa0",
+            backgroundColor: "rgba(5, 150, 105, 0.10)",
+            border: "1px solid rgba(5, 150, 105, 0.30)",
+            color: "#065f46",
             padding: "10px 14px",
             borderRadius: "6px",
             marginBottom: "14px",

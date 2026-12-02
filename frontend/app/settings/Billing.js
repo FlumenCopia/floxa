@@ -128,7 +128,7 @@ export default function Billing() {
 
   if (loading) {
     return (
-      <div style={{ padding: "40px 20px", textAlign: "center", color: "var(--text-muted, #89aca0)" }}>
+      <div style={{ padding: "40px 20px", textAlign: "center", color: "var(--text-muted, #466556)" }}>
         <RefreshCw size={24} className="animate-spin" style={{ margin: "0 auto 12px" }} />
         <div>Loading subscription & quota details...</div>
       </div>
@@ -150,12 +150,12 @@ export default function Billing() {
           style={{
             padding: "16px 20px",
             borderRadius: "10px",
-            backgroundColor: "rgba(255, 107, 107, 0.15)",
-            border: "1px solid rgba(255, 107, 107, 0.35)",
+            backgroundColor: "rgba(220, 38, 38, 0.1)",
+            border: "1px solid rgba(220, 38, 38, 0.28)",
             display: "flex",
             alignItems: "center",
             gap: "12px",
-            color: "#ff6b6b",
+            color: "#dc2626",
           }}
         >
           <AlertTriangle size={20} />
@@ -173,12 +173,12 @@ export default function Billing() {
           style={{
             padding: "16px 20px",
             borderRadius: "10px",
-            backgroundColor: "rgba(240, 180, 41, 0.15)",
-            border: "1px solid rgba(240, 180, 41, 0.35)",
+            backgroundColor: "rgba(217, 119, 6, 0.12)",
+            border: "1px solid rgba(217, 119, 6, 0.3)",
             display: "flex",
             alignItems: "center",
             gap: "12px",
-            color: "#f0b429",
+            color: "#b45309",
           }}
         >
           <Clock size={20} />
@@ -197,16 +197,16 @@ export default function Billing() {
         style={{
           padding: "24px",
           borderRadius: "12px",
-          backgroundColor: "rgba(6, 22, 15, 0.6)",
-          border: "1px solid rgba(77, 255, 160, 0.2)",
+          backgroundColor: "rgba(255, 255, 255, 0.94)",
+          border: "1px solid rgba(11, 51, 32, 0.14)",
         }}
       >
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", marginBottom: "20px" }}>
           <div>
-            <div style={{ fontSize: "11px", color: "var(--text-muted, #607f72)", textTransform: "uppercase", letterSpacing: "0.08em" }}>
+            <div style={{ fontSize: "11px", color: "var(--text-muted, #466556)", textTransform: "uppercase", letterSpacing: "0.08em", fontWeight: 600 }}>
               Current Plan
             </div>
-            <div style={{ fontSize: "22px", fontWeight: 700, color: "#fff", display: "flex", alignItems: "center", gap: "10px", marginTop: "4px" }}>
+            <div style={{ fontSize: "22px", fontWeight: 700, color: "#082417", display: "flex", alignItems: "center", gap: "10px", marginTop: "4px" }}>
               <span>{currentPlan?.name || "Free Starter"}</span>
               <span
                 style={{
@@ -214,16 +214,16 @@ export default function Billing() {
                   padding: "3px 8px",
                   borderRadius: "12px",
                   fontWeight: 600,
-                  backgroundColor: currentStatus === "active" ? "rgba(77, 255, 160, 0.15)" : "rgba(255, 107, 107, 0.15)",
-                  color: currentStatus === "active" ? "#4dffa0" : "#ff6b6b",
-                  border: `1px solid ${currentStatus === "active" ? "rgba(77, 255, 160, 0.3)" : "rgba(255, 107, 107, 0.3)"}`,
+                  backgroundColor: currentStatus === "active" ? "rgba(5, 150, 105, 0.12)" : "rgba(220, 38, 38, 0.1)",
+                  color: currentStatus === "active" ? "#065f46" : "#dc2626",
+                  border: `1px solid ${currentStatus === "active" ? "rgba(5, 150, 105, 0.25)" : "rgba(220, 38, 38, 0.25)"}`,
                   textTransform: "capitalize",
                 }}
               >
                 {currentStatus}
               </span>
             </div>
-            <div style={{ fontSize: "12px", color: "#89aca0", marginTop: "4px" }}>
+            <div style={{ fontSize: "12px", color: "#466556", marginTop: "4px" }}>
               {usage?.daysRemaining > 0 ? (
                 <span>Renews / Expires in <strong>{usage.daysRemaining} days</strong> ({new Date(usage.currentPeriodEnd).toLocaleDateString()})</span>
               ) : (
@@ -233,8 +233,8 @@ export default function Billing() {
           </div>
 
           <div style={{ textAlign: "right" }}>
-            <div style={{ fontSize: "11px", color: "var(--text-muted, #607f72)" }}>Billing Cycle</div>
-            <div style={{ fontSize: "13px", fontWeight: 600, color: "#e8f5ef", textTransform: "capitalize", marginTop: "2px" }}>
+            <div style={{ fontSize: "11px", color: "var(--text-muted, #466556)" }}>Billing Cycle</div>
+            <div style={{ fontSize: "13px", fontWeight: 600, color: "#082417", textTransform: "capitalize", marginTop: "2px" }}>
               {usage?.billingCycle || "Monthly"}
             </div>
           </div>
@@ -247,32 +247,32 @@ export default function Billing() {
             style={{
               padding: "16px",
               borderRadius: "8px",
-              backgroundColor: "rgba(255, 255, 255, 0.03)",
-              border: `1px solid ${projects.isLimitReached ? "rgba(255, 107, 107, 0.4)" : "rgba(255, 255, 255, 0.08)"}`,
+              backgroundColor: "rgba(8, 36, 23, 0.04)",
+              border: `1px solid ${projects.isLimitReached ? "rgba(220, 38, 38, 0.3)" : "rgba(8, 36, 23, 0.12)"}`,
             }}
           >
             <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: "8px" }}>
-              <div style={{ display: "flex", alignItems: "center", gap: "6px", fontSize: "13px", fontWeight: 600, color: "#fff" }}>
-                <FolderKanban size={15} color="#4dffa0" />
+              <div style={{ display: "flex", alignItems: "center", gap: "6px", fontSize: "13px", fontWeight: 600, color: "#082417" }}>
+                <FolderKanban size={15} color="#059669" />
                 <span>Active Projects</span>
               </div>
-              <span style={{ fontSize: "12px", fontWeight: 700, color: projects.isLimitReached ? "#ff6b6b" : "#4dffa0" }}>
+              <span style={{ fontSize: "12px", fontWeight: 700, color: projects.isLimitReached ? "#dc2626" : "#059669" }}>
                 {projects.current} / {projects.max === -1 ? "∞" : projects.max}
               </span>
             </div>
 
-            <div style={{ width: "100%", height: "6px", backgroundColor: "rgba(255, 255, 255, 0.08)", borderRadius: "3px", overflow: "hidden" }}>
+            <div style={{ width: "100%", height: "6px", backgroundColor: "rgba(8, 36, 23, 0.12)", borderRadius: "3px", overflow: "hidden" }}>
               <div
                 style={{
                   width: projects.max === -1 ? "15%" : `${Math.min(100, projects.percentage)}%`,
                   height: "100%",
-                  backgroundColor: projects.isLimitReached ? "#ff6b6b" : "#4dffa0",
+                  backgroundColor: projects.isLimitReached ? "#dc2626" : "#059669",
                   borderRadius: "3px",
                   transition: "width 0.3s ease",
                 }}
               />
             </div>
-            <div style={{ fontSize: "11px", color: "#89aca0", marginTop: "6px" }}>
+            <div style={{ fontSize: "11px", color: "#466556", marginTop: "6px" }}>
               {projects.isLimitReached ? "Limit reached — upgrade to launch more" : `${projects.percentage}% capacity used`}
             </div>
           </div>
@@ -282,32 +282,32 @@ export default function Billing() {
             style={{
               padding: "16px",
               borderRadius: "8px",
-              backgroundColor: "rgba(255, 255, 255, 0.03)",
-              border: `1px solid ${clients.isLimitReached ? "rgba(255, 107, 107, 0.4)" : "rgba(255, 255, 255, 0.08)"}`,
+              backgroundColor: "rgba(8, 36, 23, 0.04)",
+              border: `1px solid ${clients.isLimitReached ? "rgba(220, 38, 38, 0.3)" : "rgba(8, 36, 23, 0.12)"}`,
             }}
           >
             <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: "8px" }}>
-              <div style={{ display: "flex", alignItems: "center", gap: "6px", fontSize: "13px", fontWeight: 600, color: "#fff" }}>
-                <Users size={15} color="#60a5fa" />
+              <div style={{ display: "flex", alignItems: "center", gap: "6px", fontSize: "13px", fontWeight: 600, color: "#082417" }}>
+                <Users size={15} color="#0284c7" />
                 <span>Onboarded Clients</span>
               </div>
-              <span style={{ fontSize: "12px", fontWeight: 700, color: clients.isLimitReached ? "#ff6b6b" : "#60a5fa" }}>
+              <span style={{ fontSize: "12px", fontWeight: 700, color: clients.isLimitReached ? "#dc2626" : "#0284c7" }}>
                 {clients.current} / {clients.max === -1 ? "∞" : clients.max}
               </span>
             </div>
 
-            <div style={{ width: "100%", height: "6px", backgroundColor: "rgba(255, 255, 255, 0.08)", borderRadius: "3px", overflow: "hidden" }}>
+            <div style={{ width: "100%", height: "6px", backgroundColor: "rgba(8, 36, 23, 0.12)", borderRadius: "3px", overflow: "hidden" }}>
               <div
                 style={{
                   width: clients.max === -1 ? "15%" : `${Math.min(100, clients.percentage)}%`,
                   height: "100%",
-                  backgroundColor: clients.isLimitReached ? "#ff6b6b" : "#60a5fa",
+                  backgroundColor: clients.isLimitReached ? "#dc2626" : "#0284c7",
                   borderRadius: "3px",
                   transition: "width 0.3s ease",
                 }}
               />
             </div>
-            <div style={{ fontSize: "11px", color: "#89aca0", marginTop: "6px" }}>
+            <div style={{ fontSize: "11px", color: "#466556", marginTop: "6px" }}>
               {clients.isLimitReached ? "Limit reached — upgrade to onboard more" : `${clients.percentage}% capacity used`}
             </div>
           </div>
@@ -317,10 +317,10 @@ export default function Billing() {
       {/* 3. Cycle Switcher & Plan Matrix */}
       <div>
         <div style={{ textAlign: "center", marginBottom: "24px" }}>
-          <h2 style={{ fontSize: "20px", fontWeight: 700, color: "#fff", margin: 0 }}>
+          <h2 style={{ fontSize: "20px", fontWeight: 700, color: "#082417", margin: 0 }}>
             Choose or Renew Your Subscription Tier
           </h2>
-          <p style={{ fontSize: "13px", color: "#89aca0", margin: "6px 0 16px" }}>
+          <p style={{ fontSize: "13px", color: "#466556", margin: "6px 0 16px" }}>
             Expand your project capacity, client onboarding limits, and unlock SLA escalation monitoring.
           </p>
 
@@ -328,8 +328,8 @@ export default function Billing() {
           <div
             style={{
               display: "inline-flex",
-              backgroundColor: "rgba(255, 255, 255, 0.05)",
-              border: "1px solid rgba(255, 255, 255, 0.1)",
+              backgroundColor: "rgba(8, 36, 23, 0.06)",
+              border: "1px solid rgba(8, 36, 23, 0.12)",
               borderRadius: "30px",
               padding: "4px",
               gap: "4px",
@@ -342,8 +342,8 @@ export default function Billing() {
                 padding: "8px 18px",
                 borderRadius: "24px",
                 border: "none",
-                backgroundColor: billingCycle === "monthly" ? "#4dffa0" : "transparent",
-                color: billingCycle === "monthly" ? "#020806" : "#89aca0",
+                backgroundColor: billingCycle === "monthly" ? "#082417" : "transparent",
+                color: billingCycle === "monthly" ? "#ffffff" : "#466556",
                 fontSize: "12px",
                 fontWeight: 700,
                 cursor: "pointer",
@@ -360,8 +360,8 @@ export default function Billing() {
                 padding: "8px 18px",
                 borderRadius: "24px",
                 border: "none",
-                backgroundColor: billingCycle === "semi_annual" ? "#4dffa0" : "transparent",
-                color: billingCycle === "semi_annual" ? "#020806" : "#89aca0",
+                backgroundColor: billingCycle === "semi_annual" ? "#082417" : "transparent",
+                color: billingCycle === "semi_annual" ? "#ffffff" : "#466556",
                 fontSize: "12px",
                 fontWeight: 700,
                 cursor: "pointer",
@@ -377,8 +377,8 @@ export default function Billing() {
                   fontSize: "10px",
                   padding: "1px 6px",
                   borderRadius: "10px",
-                  backgroundColor: billingCycle === "semi_annual" ? "rgba(0,0,0,0.2)" : "rgba(77, 255, 160, 0.15)",
-                  color: billingCycle === "semi_annual" ? "#000" : "#4dffa0",
+                  backgroundColor: billingCycle === "semi_annual" ? "rgba(255, 255, 255, 0.2)" : "rgba(5, 150, 105, 0.14)",
+                  color: billingCycle === "semi_annual" ? "#ffffff" : "#065f46",
                 }}
               >
                 Save 15%
@@ -392,8 +392,8 @@ export default function Billing() {
                 padding: "8px 18px",
                 borderRadius: "24px",
                 border: "none",
-                backgroundColor: billingCycle === "yearly" ? "#4dffa0" : "transparent",
-                color: billingCycle === "yearly" ? "#020806" : "#89aca0",
+                backgroundColor: billingCycle === "yearly" ? "#082417" : "transparent",
+                color: billingCycle === "yearly" ? "#ffffff" : "#466556",
                 fontSize: "12px",
                 fontWeight: 700,
                 cursor: "pointer",
@@ -409,8 +409,8 @@ export default function Billing() {
                   fontSize: "10px",
                   padding: "1px 6px",
                   borderRadius: "10px",
-                  backgroundColor: billingCycle === "yearly" ? "rgba(0,0,0,0.2)" : "rgba(77, 255, 160, 0.15)",
-                  color: billingCycle === "yearly" ? "#000" : "#4dffa0",
+                  backgroundColor: billingCycle === "yearly" ? "rgba(255, 255, 255, 0.2)" : "rgba(5, 150, 105, 0.14)",
+                  color: billingCycle === "yearly" ? "#ffffff" : "#065f46",
                 }}
               >
                 Save 30%
@@ -455,17 +455,17 @@ export default function Billing() {
                 key={p.slug}
                 style={{
                   borderRadius: "12px",
-                  backgroundColor: isCurrent ? "rgba(77, 255, 160, 0.04)" : "rgba(6, 22, 15, 0.6)",
+                  backgroundColor: isCurrent ? "rgba(244, 251, 247, 0.98)" : "rgba(255, 255, 255, 0.94)",
                   border: isCurrent
-                    ? "2px solid #4dffa0"
+                    ? "2px solid #059669"
                     : p.badge
-                    ? "1px solid rgba(77, 255, 160, 0.3)"
-                    : "1px solid rgba(255, 255, 255, 0.08)",
+                    ? "1px solid rgba(5, 150, 105, 0.35)"
+                    : "1px solid rgba(11, 51, 32, 0.14)",
                   padding: "24px",
                   display: "flex",
                   flexDirection: "column",
                   position: "relative",
-                  boxShadow: isCurrent ? "0 0 20px rgba(77, 255, 160, 0.15)" : "none",
+                  boxShadow: isCurrent ? "0 12px 28px rgba(5, 150, 105, 0.14)" : "0 10px 24px rgba(8, 36, 23, 0.06)",
                 }}
               >
                 {p.badge && (
@@ -474,8 +474,8 @@ export default function Billing() {
                       position: "absolute",
                       top: "-10px",
                       right: "20px",
-                      backgroundColor: "#4dffa0",
-                      color: "#020806",
+                      backgroundColor: "#059669",
+                      color: "#ffffff",
                       fontSize: "10px",
                       fontWeight: 800,
                       padding: "2px 8px",
@@ -488,21 +488,21 @@ export default function Billing() {
                   </div>
                 )}
 
-                <div style={{ fontSize: "18px", fontWeight: 700, color: "#fff", marginBottom: "4px" }}>{p.name}</div>
-                <div style={{ fontSize: "12px", color: "#89aca0", minHeight: "36px", marginBottom: "16px" }}>
+                <div style={{ fontSize: "18px", fontWeight: 700, color: "#082417", marginBottom: "4px" }}>{p.name}</div>
+                <div style={{ fontSize: "12px", color: "#466556", minHeight: "36px", marginBottom: "16px" }}>
                   {p.description}
                 </div>
 
                 {/* Price Display */}
                 <div style={{ marginBottom: "20px" }}>
                   <div style={{ display: "flex", alignItems: "baseline", gap: "4px" }}>
-                    <span style={{ fontSize: "28px", fontWeight: 800, color: "#e8f5ef" }}>
+                    <span style={{ fontSize: "28px", fontWeight: 800, color: "#082417" }}>
                       {displayPrice === 0 ? "Free" : `₹${displayPrice.toLocaleString()}`}
                     </span>
-                    {displayPrice > 0 && <span style={{ fontSize: "12px", color: "#607f72" }}>/mo</span>}
+                    {displayPrice > 0 && <span style={{ fontSize: "12px", color: "#466556" }}>/mo</span>}
                   </div>
                   {displayPrice > 0 && (
-                    <div style={{ fontSize: "11px", color: "#89aca0", marginTop: "2px" }}>{cycleDetail}</div>
+                    <div style={{ fontSize: "11px", color: "#466556", marginTop: "2px" }}>{cycleDetail}</div>
                   )}
                 </div>
 
@@ -515,9 +515,9 @@ export default function Billing() {
                     width: "100%",
                     padding: "10px 16px",
                     borderRadius: "6px",
-                    border: isCurrent ? "1px solid rgba(77, 255, 160, 0.4)" : "none",
-                    backgroundColor: isCurrent ? "rgba(77, 255, 160, 0.1)" : "#4dffa0",
-                    color: isCurrent ? "#4dffa0" : "#020806",
+                    border: isCurrent ? "1px solid rgba(5, 150, 105, 0.35)" : "none",
+                    backgroundColor: isCurrent ? "rgba(5, 150, 105, 0.12)" : "#082417",
+                    color: isCurrent ? "#065f46" : "#ffffff",
                     fontSize: "13px",
                     fontWeight: 700,
                     cursor: "pointer",
@@ -542,10 +542,10 @@ export default function Billing() {
                 </button>
 
                 {/* Features Checklist */}
-                <div style={{ display: "flex", flexDirection: "column", gap: "10px", marginTop: "auto", borderTop: "1px solid rgba(255, 255, 255, 0.06)", paddingTop: "16px" }}>
+                <div style={{ display: "flex", flexDirection: "column", gap: "10px", marginTop: "auto", borderTop: "1px solid rgba(11, 51, 32, 0.1)", paddingTop: "16px" }}>
                   {bullets.map((feature, i) => (
-                    <div key={i} style={{ display: "flex", alignItems: "flex-start", gap: "8px", fontSize: "12px", color: "#e8f5ef" }}>
-                      <Check size={14} color="#4dffa0" style={{ flexShrink: 0, marginTop: "2px" }} />
+                    <div key={i} style={{ display: "flex", alignItems: "flex-start", gap: "8px", fontSize: "12px", color: "#163628" }}>
+                      <Check size={14} color="#059669" style={{ flexShrink: 0, marginTop: "2px" }} />
                       <span>{feature}</span>
                     </div>
                   ))}
@@ -563,19 +563,19 @@ export default function Billing() {
           style={{
             padding: "24px",
             borderRadius: "12px",
-            backgroundColor: "rgba(6, 22, 15, 0.6)",
-            border: "1px solid rgba(255, 255, 255, 0.08)",
+            backgroundColor: "rgba(255, 255, 255, 0.94)",
+            border: "1px solid rgba(11, 51, 32, 0.14)",
           }}
         >
-          <div style={{ fontSize: "15px", fontWeight: 700, color: "#fff", marginBottom: "14px", display: "flex", alignItems: "center", gap: "8px" }}>
-            <FileText size={16} color="#4dffa0" />
+          <div style={{ fontSize: "15px", fontWeight: 700, color: "#082417", marginBottom: "14px", display: "flex", alignItems: "center", gap: "8px" }}>
+            <FileText size={16} color="#059669" />
             <span>Subscription Invoices & Receipts</span>
           </div>
 
           <div style={{ overflowX: "auto" }}>
             <table style={{ width: "100%", borderCollapse: "collapse", fontSize: "12px" }}>
               <thead>
-                <tr style={{ borderBottom: "1px solid rgba(255, 255, 255, 0.08)", textAlign: "left", color: "#607f72" }}>
+                <tr style={{ borderBottom: "1px solid rgba(11, 51, 32, 0.12)", textAlign: "left", color: "#466556" }}>
                   <th style={{ padding: "8px 12px" }}>Invoice #</th>
                   <th style={{ padding: "8px 12px" }}>Plan Tier</th>
                   <th style={{ padding: "8px 12px" }}>Cycle</th>
@@ -586,14 +586,14 @@ export default function Billing() {
               </thead>
               <tbody>
                 {invoices.map((inv) => (
-                  <tr key={inv.id} style={{ borderBottom: "1px solid rgba(255, 255, 255, 0.04)" }}>
-                    <td style={{ padding: "10px 12px", color: "#e8f5ef", fontWeight: 600 }}>{inv.invoiceNumber}</td>
-                    <td style={{ padding: "10px 12px", color: "#4dffa0", textTransform: "capitalize" }}>{inv.planSlug}</td>
-                    <td style={{ padding: "10px 12px", color: "#89aca0", textTransform: "capitalize" }}>{inv.billingCycle}</td>
-                    <td style={{ padding: "10px 12px", color: "#fff", fontWeight: 600 }}>₹{inv.amount.toLocaleString()}</td>
-                    <td style={{ padding: "10px 12px", color: "#607f72" }}>{new Date(inv.createdAt).toLocaleDateString()}</td>
+                  <tr key={inv.id} style={{ borderBottom: "1px solid rgba(11, 51, 32, 0.08)" }}>
+                    <td style={{ padding: "10px 12px", color: "#082417", fontWeight: 600 }}>{inv.invoiceNumber}</td>
+                    <td style={{ padding: "10px 12px", color: "#059669", fontWeight: 600, textTransform: "capitalize" }}>{inv.planSlug}</td>
+                    <td style={{ padding: "10px 12px", color: "#466556", textTransform: "capitalize" }}>{inv.billingCycle}</td>
+                    <td style={{ padding: "10px 12px", color: "#082417", fontWeight: 600 }}>₹{inv.amount.toLocaleString()}</td>
+                    <td style={{ padding: "10px 12px", color: "#466556" }}>{new Date(inv.createdAt).toLocaleDateString()}</td>
                     <td style={{ padding: "10px 12px" }}>
-                      <span style={{ padding: "2px 6px", borderRadius: "4px", backgroundColor: "rgba(77, 255, 160, 0.1)", color: "#4dffa0", fontSize: "10px", fontWeight: 700 }}>
+                      <span style={{ padding: "2px 6px", borderRadius: "4px", backgroundColor: "rgba(5, 150, 105, 0.12)", color: "#065f46", fontSize: "10px", fontWeight: 700 }}>
                         Paid
                       </span>
                     </td>

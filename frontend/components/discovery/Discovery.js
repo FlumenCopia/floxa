@@ -1366,15 +1366,15 @@ function OverviewPanel({
   return (
     <div className="discovery-overview-grid">
       {project ? (
-        <section className="discovery-card discovery-panel discovery-overview-card" style={{ gridColumn: "1 / -1", border: "1px solid rgba(77, 255, 160, 0.25)" }}>
+        <section className="discovery-card discovery-panel discovery-overview-card" style={{ gridColumn: "1 / -1", border: "1px solid rgba(5, 150, 105, 0.24)" }}>
           <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", marginBottom: "6px" }}>
-            <h2 className="discovery-panel-title" style={{ margin: 0, color: "#4dffa0", fontSize: "14px" }}>Selected Project</h2>
+            <h2 className="discovery-panel-title" style={{ margin: 0, color: "#059669", fontSize: "14px" }}>Selected Project</h2>
             <span style={{
               fontSize: "10px",
               padding: "2px 8px",
               borderRadius: "999px",
-              background: "rgba(77, 255, 160, 0.15)",
-              color: "#4dffa0",
+              background: "rgba(5, 150, 105, 0.12)",
+              color: "#065f46",
               fontWeight: 600,
               textTransform: "uppercase"
             }}>{sector !== "No sector available" ? sector : "Active"}</span>
@@ -1382,12 +1382,12 @@ function OverviewPanel({
           <div style={{
             fontSize: "24px",
             fontWeight: 700,
-            color: "#ffffff",
+            color: "#082417",
             margin: "6px 0 2px"
           }}>
             {project?.title || project?.company_name || "Selected Project"}
           </div>
-          <p style={{ margin: 0, fontSize: "12px", color: "#89aca0" }}>
+          <p style={{ margin: 0, fontSize: "12px", color: "#466556" }}>
             {project?.company_name && project?.title && project.company_name !== project.title ? `${project.company_name} • ` : ""}
             Client: {clientName} • Value: {value}
           </p>
@@ -1863,20 +1863,20 @@ function BrandDnaPanel({ summary, brandDNA, generatingBrandDNA, brandDNAError, o
 
             {clientFont ? (
               <div className="discovery-form-block" style={{
-                background: "rgba(77, 255, 160, 0.05)",
-                border: "1px solid rgba(77, 255, 160, 0.28)",
+                background: "rgba(5, 150, 105, 0.06)",
+                border: "1px solid rgba(5, 150, 105, 0.24)",
                 borderRadius: "10px",
                 padding: "14px 16px",
                 marginTop: "12px",
               }}>
-                <div className="discovery-form-label" style={{ color: "#4dffa0", fontWeight: 700, display: "flex", alignItems: "center", gap: "6px" }}>
+                <div className="discovery-form-label" style={{ color: "#065f46", fontWeight: 700, display: "flex", alignItems: "center", gap: "6px" }}>
                   <span>Client Selected Typography (Brand Directive)</span>
                   <span style={{
                     fontSize: "10px",
                     padding: "2px 8px",
                     borderRadius: "999px",
-                    background: "rgba(77, 255, 160, 0.2)",
-                    color: "#4dffa0",
+                    background: "rgba(5, 150, 105, 0.14)",
+                    color: "#065f46",
                     fontWeight: 600,
                     textTransform: "uppercase"
                   }}>Client Chosen</span>
@@ -1884,12 +1884,12 @@ function BrandDnaPanel({ summary, brandDNA, generatingBrandDNA, brandDNAError, o
                 <div style={{
                   fontFamily: `"${clientFont}", sans-serif`,
                   fontSize: "24px",
-                  color: "#ffffff",
+                  color: "#082417",
                   margin: "8px 0 4px"
                 }}>
                   {clientFont}
                 </div>
-                <span style={{ fontSize: "12px", color: "#89aca0" }}>
+                <span style={{ fontSize: "12px", color: "#466556" }}>
                   Selected by client in onboarding portal to guide logo concepts, headings, and branding deliverables.
                 </span>
               </div>
@@ -2121,13 +2121,13 @@ function BrandDnaPanel({ summary, brandDNA, generatingBrandDNA, brandDNAError, o
                 {brandDNA.design_rules.dos?.length > 0 ? (
                   <div className="brand-dna-rules-col dos">
                     <div className="brand-dna-rules-title">
-                      <CheckCircle2 size={15} color="#4dffa0" />
+                      <CheckCircle2 size={15} color="#059669" />
                       Creative Dos (Encouraged)
                     </div>
                     <ul className="brand-dna-rules-list">
                       {brandDNA.design_rules.dos.map((item, idx) => (
                         <li className="brand-dna-rules-item" key={idx}>
-                          <span className="brand-dna-rule-bullet" style={{ color: "#4dffa0" }}>&bull;</span>
+                          <span className="brand-dna-rule-bullet" style={{ color: "#059669" }}>&bull;</span>
                           <span className="brand-dna-rule-text">{item}</span>
                         </li>
                       ))}
@@ -2138,13 +2138,13 @@ function BrandDnaPanel({ summary, brandDNA, generatingBrandDNA, brandDNAError, o
                 {brandDNA.design_rules.donts?.length > 0 ? (
                   <div className="brand-dna-rules-col donts">
                     <div className="brand-dna-rules-title">
-                      <XCircle size={15} color="#f87171" />
+                      <XCircle size={15} color="#dc2626" />
                       Creative Don&apos;ts (Prohibited)
                     </div>
                     <ul className="brand-dna-rules-list">
                       {brandDNA.design_rules.donts.map((item, idx) => (
                         <li className="brand-dna-rules-item" key={idx}>
-                          <span className="brand-dna-rule-bullet" style={{ color: "#f87171" }}>&bull;</span>
+                          <span className="brand-dna-rule-bullet" style={{ color: "#dc2626" }}>&bull;</span>
                           <span className="brand-dna-rule-text">{item}</span>
                         </li>
                       ))}
@@ -3933,8 +3933,8 @@ function DeliverablesPanel({ project, projectId, onProjectRefresh }) {
         <section
           className="discovery-card"
           style={{
-            background: "rgba(10, 25, 20, 0.75)",
-            border: "1px solid rgba(77, 255, 160, 0.22)",
+            background: "rgba(255, 255, 255, 0.94)",
+            border: "1px solid rgba(5, 150, 105, 0.22)",
             borderRadius: "14px",
             padding: "16px 20px",
             display: "flex",
@@ -3950,8 +3950,8 @@ function DeliverablesPanel({ project, projectId, onProjectRefresh }) {
                 width: "40px",
                 height: "40px",
                 borderRadius: "10px",
-                background: project.deliveryDeadline || project.delivery_deadline ? "rgba(16, 185, 129, 0.16)" : "rgba(56, 189, 248, 0.16)",
-                color: project.deliveryDeadline || project.delivery_deadline ? "#34d399" : "#38bdf8",
+                background: project.deliveryDeadline || project.delivery_deadline ? "rgba(5, 150, 105, 0.12)" : "rgba(2, 132, 199, 0.12)",
+                color: project.deliveryDeadline || project.delivery_deadline ? "#059669" : "#0284c7",
                 display: "flex",
                 alignItems: "center",
                 justifyContent: "center",
@@ -3960,12 +3960,12 @@ function DeliverablesPanel({ project, projectId, onProjectRefresh }) {
               <CalendarCheck size={20} />
             </div>
             <div>
-              <div style={{ fontSize: "14px", fontWeight: 700, color: "#f8fafc" }}>
+              <div style={{ fontSize: "14px", fontWeight: 700, color: "#082417" }}>
                 {project.deliveryDeadline || project.delivery_deadline
                   ? `Committed Deliverables Deadline: ${new Date(project.deliveryDeadline || project.delivery_deadline).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" })}`
                   : "Committed Deliverables Deadline: Not Set Yet"}
               </div>
-              <div style={{ fontSize: "12px", color: "#94a3b8", marginTop: "2px" }}>
+              <div style={{ fontSize: "12px", color: "#466556", marginTop: "2px" }}>
                 {project.deliveryDeadline || project.delivery_deadline
                   ? `Client portal shows deliverables due ${project.deadlineDaysRemaining ? `in ${project.deadlineDaysRemaining} days` : "today"}.`
                   : "Commit a delivery deadline so your client sees the delivery date on their portal."}
@@ -3982,19 +3982,19 @@ function DeliverablesPanel({ project, projectId, onProjectRefresh }) {
       <section
         className="discovery-card"
         style={{
-          background: "rgba(2, 35, 28, 0.75)",
-          border: "1px solid rgba(16, 185, 129, 0.22)",
+          background: "linear-gradient(145deg, rgba(255, 255, 255, 0.94) 0%, rgba(244, 249, 246, 0.96) 100%)",
+          border: "1px solid rgba(5, 150, 105, 0.22)",
           borderRadius: "14px",
           padding: "22px 24px",
-          boxShadow: "0 4px 20px rgba(0, 0, 0, 0.25)",
+          boxShadow: "0 12px 28px rgba(8, 36, 23, 0.08)",
         }}
       >
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: "1.25rem" }}>
           <div>
-            <h2 style={{ fontSize: "1.25rem", fontWeight: "700", color: "#f8fafc", margin: "0 0 4px" }}>
+            <h2 style={{ fontSize: "1.25rem", fontWeight: "700", color: "#082417", margin: "0 0 4px" }}>
               Automated Brand Guidelines & Delivery Proposal
             </h2>
-            <p style={{ color: "#94a3b8", fontSize: "0.88rem", margin: 0, lineHeight: 1.4 }}>
+            <p style={{ color: "#466556", fontSize: "0.88rem", margin: 0, lineHeight: 1.4 }}>
               Compiles Brand DNA, selected visual directions, approved logo concepts, and payment settlement audit into the official proposal PDF.
             </p>
           </div>
@@ -4011,17 +4011,17 @@ function DeliverablesPanel({ project, projectId, onProjectRefresh }) {
 
       {/* Upload Custom Deliverables */}
       <section className="discovery-card" style={{ padding: "20px", borderRadius: "14px" }}>
-        <h2 style={{ fontSize: "1.15rem", fontWeight: "700", color: "#f8fafc", margin: "0 0 4px" }}>
+        <h2 style={{ fontSize: "1.15rem", fontWeight: "700", color: "#082417", margin: "0 0 4px" }}>
           Upload Additional Deliverable Files
         </h2>
-        <p style={{ color: "#94a3b8", fontSize: "0.85rem", margin: "0 0 16px" }}>
+        <p style={{ color: "#466556", fontSize: "0.85rem", margin: "0 0 16px" }}>
           Upload client deliverables such as source vector packages (.AI, .SVG, .ZIP) or brand asset archives.
         </p>
 
         <form onSubmit={handleUpload} style={{ display: "flex", flexDirection: "column", gap: "14px" }}>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))", gap: "14px" }}>
             <div>
-              <label style={{ display: "block", fontSize: "0.85rem", color: "#cbd5e1", marginBottom: "6px" }}>
+              <label style={{ display: "block", fontSize: "0.85rem", color: "#163628", fontWeight: 600, marginBottom: "6px" }}>
                 Title
               </label>
               <input
@@ -4032,10 +4032,10 @@ function DeliverablesPanel({ project, projectId, onProjectRefresh }) {
                 style={{
                   width: "100%",
                   height: "42px",
-                  background: "rgba(0, 0, 0, 0.3)",
-                  border: "1px solid rgba(255, 255, 255, 0.12)",
+                  background: "rgba(255, 255, 255, 0.96)",
+                  border: "1px solid rgba(11, 51, 32, 0.16)",
                   borderRadius: "5px",
-                  color: "#ffffff",
+                  color: "#082417",
                   padding: "0 14px",
                   fontSize: "0.9rem",
                   outline: "none",
@@ -4044,7 +4044,7 @@ function DeliverablesPanel({ project, projectId, onProjectRefresh }) {
             </div>
 
             <div>
-              <label style={{ display: "block", fontSize: "0.85rem", color: "#cbd5e1", marginBottom: "6px" }}>
+              <label style={{ display: "block", fontSize: "0.85rem", color: "#163628", fontWeight: 600, marginBottom: "6px" }}>
                 Deliverable File
               </label>
               <input
@@ -4054,10 +4054,10 @@ function DeliverablesPanel({ project, projectId, onProjectRefresh }) {
                 style={{
                   width: "100%",
                   height: "42px",
-                  background: "rgba(0, 0, 0, 0.3)",
-                  border: "1px solid rgba(255, 255, 255, 0.12)",
+                  background: "rgba(255, 255, 255, 0.96)",
+                  border: "1px solid rgba(11, 51, 32, 0.16)",
                   borderRadius: "5px",
-                  color: "#ffffff",
+                  color: "#082417",
                   padding: "4px 10px",
                   fontSize: "0.85rem",
                   display: "flex",
@@ -4068,7 +4068,7 @@ function DeliverablesPanel({ project, projectId, onProjectRefresh }) {
           </div>
 
           <div>
-            <label style={{ display: "block", fontSize: "0.85rem", color: "#cbd5e1", marginBottom: "6px" }}>
+            <label style={{ display: "block", fontSize: "0.85rem", color: "#163628", fontWeight: 600, marginBottom: "6px" }}>
               Delivery Description (Optional)
             </label>
             <textarea
@@ -4078,10 +4078,10 @@ function DeliverablesPanel({ project, projectId, onProjectRefresh }) {
               rows={2}
               style={{
                 width: "100%",
-                background: "rgba(0, 0, 0, 0.3)",
-                border: "1px solid rgba(255, 255, 255, 0.12)",
+                background: "rgba(255, 255, 255, 0.96)",
+                border: "1px solid rgba(11, 51, 32, 0.16)",
                 borderRadius: "5px",
-                color: "#ffffff",
+                color: "#082417",
                 padding: "10px 14px",
                 fontSize: "0.9rem",
                 outline: "none",
@@ -4093,7 +4093,7 @@ function DeliverablesPanel({ project, projectId, onProjectRefresh }) {
           <FileDetails file={form.file} />
 
           {error ? (
-            <div style={{ color: "#ef4444", fontSize: "0.85rem", background: "rgba(239, 68, 68, 0.1)", padding: "8px 12px", borderRadius: "6px" }}>
+            <div style={{ color: "#dc2626", fontSize: "0.85rem", background: "rgba(220, 38, 38, 0.08)", border: "1px solid rgba(220, 38, 38, 0.22)", padding: "8px 12px", borderRadius: "6px" }}>
               {error}
             </div>
           ) : null}
@@ -4114,26 +4114,26 @@ function DeliverablesPanel({ project, projectId, onProjectRefresh }) {
       <section className="discovery-card" style={{ padding: "20px", borderRadius: "14px" }}>
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: "16px" }}>
           <div>
-            <h2 style={{ fontSize: "1.15rem", fontWeight: "700", color: "#f8fafc", margin: 0 }}>
+            <h2 style={{ fontSize: "1.15rem", fontWeight: "700", color: "#082417", margin: 0 }}>
               Deliverable Files & Packages
             </h2>
-            <p style={{ color: "#94a3b8", fontSize: "0.85rem", margin: "2px 0 0" }}>
+            <p style={{ color: "#466556", fontSize: "0.85rem", margin: "2px 0 0" }}>
               Official files available for client review and final download.
             </p>
           </div>
-          <span style={{ fontSize: "12px", background: "rgba(255, 255, 255, 0.06)", color: "#cbd5e1", padding: "4px 10px", borderRadius: "999px" }}>
+          <span style={{ fontSize: "12px", background: "rgba(11, 51, 32, 0.06)", border: "1px solid rgba(11, 51, 32, 0.12)", color: "#163628", padding: "4px 10px", borderRadius: "999px", fontWeight: 600 }}>
             {deliverables.length} {deliverables.length === 1 ? "File" : "Files"}
           </span>
         </div>
 
         {loading ? (
-          <div style={{ color: "#94a3b8", padding: "20px", textAlign: "center" }}>
+          <div style={{ color: "#466556", padding: "20px", textAlign: "center" }}>
             Loading deliverables...
           </div>
         ) : null}
 
         {!loading && deliverables.length === 0 ? (
-          <div style={{ color: "#94a3b8", padding: "30px", textAlign: "center", background: "rgba(0,0,0,0.2)", borderRadius: "10px" }}>
+          <div style={{ color: "#466556", padding: "30px", textAlign: "center", background: "rgba(11, 51, 32, 0.04)", border: "1px dashed rgba(11, 51, 32, 0.14)", borderRadius: "10px" }}>
             No deliverable files created yet. Click <strong>Auto-Generate Deliverables PDF</strong> above or upload a custom file.
           </div>
         ) : null}
@@ -4144,22 +4144,22 @@ function DeliverablesPanel({ project, projectId, onProjectRefresh }) {
               <article
                 key={item.id}
                 style={{
-                  background: "rgba(2, 35, 28, 0.75)",
-                  border: item.status === "shared" ? "1px solid rgba(16, 185, 129, 0.45)" : "1px solid rgba(16, 185, 129, 0.2)",
+                  background: "rgba(255, 255, 255, 0.94)",
+                  border: item.status === "shared" ? "1px solid rgba(5, 150, 105, 0.36)" : "1px solid rgba(11, 51, 32, 0.14)",
                   borderRadius: "12px",
                   padding: "18px",
                   display: "flex",
                   flexDirection: "column",
                   justifyContent: "space-between",
                   gap: "14px",
-                  boxShadow: "0 4px 14px rgba(0, 0, 0, 0.2)",
+                  boxShadow: "0 8px 20px rgba(8, 36, 23, 0.06)",
                   overflow: "hidden",
                   minWidth: 0,
                 }}
               >
                 <div style={{ minWidth: 0, overflow: "hidden" }}>
                   <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", gap: "8px", marginBottom: "8px" }}>
-                    <h3 style={{ fontSize: "1.05rem", fontWeight: "700", color: "#f8fafc", margin: 0, wordBreak: "break-word" }}>
+                    <h3 style={{ fontSize: "1.05rem", fontWeight: "700", color: "#082417", margin: 0, wordBreak: "break-word" }}>
                       {item.title}
                     </h3>
                     <span className={`badge ${getDeliverableStatusClass(item.status)}`} style={{ flexShrink: 0 }}>
@@ -4167,11 +4167,11 @@ function DeliverablesPanel({ project, projectId, onProjectRefresh }) {
                     </span>
                   </div>
 
-                  <p style={{ fontSize: "0.85rem", color: "#94a3b8", margin: "0 0 12px", lineHeight: 1.4, wordBreak: "break-word" }}>
+                  <p style={{ fontSize: "0.85rem", color: "#466556", margin: "0 0 12px", lineHeight: 1.4, wordBreak: "break-word" }}>
                     {item.description || "No description provided."}
                   </p>
 
-                  <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: "8px", fontSize: "0.78rem", color: "#6ee7b7", maxWidth: "100%", overflow: "hidden" }}>
+                  <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: "8px", fontSize: "0.78rem", color: "#059669", fontWeight: 600, maxWidth: "100%", overflow: "hidden" }}>
                     <span style={{ maxWidth: "100%", overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap", display: "inline-flex", alignItems: "center", gap: "5px" }} title={item.file_name}>
                       <FileText size={13} style={{ flexShrink: 0 }} />
                       <span style={{ overflow: "hidden", textOverflow: "ellipsis" }}>{item.file_name || "File attached"}</span>
