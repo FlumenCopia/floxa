@@ -180,6 +180,8 @@ textarea {
   padding: clamp(64px, 7vw, 96px) clamp(44px, 6vw, 84px);
   overflow: hidden;
   border: 1px solid rgba(255, 255, 255, 0.14);
+  border-left: none;
+  border-right: none;
   border-radius: 44px;
   background: linear-gradient(135deg, rgba(255, 255, 255, 0.025) 0%, rgba(0, 8, 5, 0.28) 100%);
   backdrop-filter: none;
@@ -9757,11 +9759,7 @@ section:not(.client-welcome-stage)::after,
 /* ============================================================
    SAME CARD STYLE (RADIUS, FROSTED GLASS SEPARATED BY CONTEXT)
    ============================================================ */
-.login-card {
-  border-radius: 44px !important;
-  border: 1px solid rgba(255, 255, 255, 0.14) !important;
-}
-
+.login-card,
 .client-welcome-glass {
   border-radius: 44px !important;
   border-left: none !important;
