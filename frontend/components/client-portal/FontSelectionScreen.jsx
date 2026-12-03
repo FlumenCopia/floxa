@@ -14,7 +14,6 @@ import {
 } from "lucide-react";
 import { clientPortalService } from "../../services/clientPortalService";
 import "./FontSelectionScreen.css";
-
 export const GOOGLE_FONTS_CATALOG = [
   // --- Sans-Serif ---
   { name: "Inter", category: "Sans-Serif", styles: "9 styles", designer: "Rasmus Andersson" },
@@ -91,8 +90,8 @@ export function FontSelectionScreen({
   project = {},
   clientData = {},
   token = "",
-  onNext = () => {},
-  onProjectRefresh = () => {},
+  onNext = () => { },
+  onProjectRefresh = () => { },
 }) {
   const projectId = project?.id || project?._id || project?.project_id || "";
   const companyName = clientData?.company_name || clientData?.clientCompany || project?.company_name || project?.name || "";
@@ -136,7 +135,7 @@ export function FontSelectionScreen({
       if (stored?.previewSample) {
         setPreviewText(stored.previewSample);
       }
-    } catch {}
+    } catch { }
   }, [projectId, token]);
 
   // Dynamically load Google Fonts into document head
@@ -181,7 +180,7 @@ export function FontSelectionScreen({
         document.fonts.load(`1em "${selectedFont}"`);
         document.fonts.load(`bold 1em "${selectedFont}"`);
       }
-    } catch {}
+    } catch { }
   }, [selectedFont]);
 
   // Filter fonts based on category and search query
