@@ -933,11 +933,11 @@ textarea {
   border-radius: 5px;
   color: #ffffff;
   font-weight: 600;
-  background: linear-gradient(135deg, rgba(7, 28, 18, 0.94) 0%, rgba(4, 18, 12, 0.96) 100%);
+  background: #0d2f1d;
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
-  border: 1px solid rgba(77, 255, 160, 0.36);
-  box-shadow: 0 6px 16px rgba(6, 24, 16, 0.2);
+  border: 1px solid rgba(77, 255, 160, 0.28);
+  box-shadow: 0 6px 16px rgba(13, 47, 29, 0.24);
 }
 
 .nav-item.active .nav-icon {
@@ -1009,18 +1009,18 @@ textarea {
   gap: 12px;
   padding: 10px 14px;
   border-radius: 16px;
-  background: linear-gradient(135deg, rgba(7, 28, 18, 0.94) 0%, rgba(4, 18, 12, 0.96) 100%);
+  background: #0d2f1d;
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
   border: 1px solid rgba(77, 255, 160, 0.24);
-  box-shadow: 0 8px 22px rgba(6, 24, 16, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+  box-shadow: 0 8px 22px rgba(13, 47, 29, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.1);
   transition: all 0.22s ease;
 }
 
 .user-chip:hover {
-  background: linear-gradient(135deg, rgba(9, 36, 24, 0.96) 0%, rgba(5, 22, 15, 0.98) 100%);
+  background: #134229;
   border-color: rgba(77, 255, 160, 0.38);
-  box-shadow: 0 10px 26px rgba(6, 24, 16, 0.3);
+  box-shadow: 0 10px 26px rgba(13, 47, 29, 0.3);
 }
 
 .avatar {
@@ -1562,15 +1562,15 @@ textarea {
 }
 
 .shell .btn-primary {
-  background: linear-gradient(135deg, #0b3320 0%, #061c12 100%);
+  background: #0d2f1d;
   color: #ffffff;
-  border: 1px solid rgba(5, 150, 105, 0.35);
-  box-shadow: 0 4px 12px rgba(8, 36, 23, 0.16);
+  border: 1px solid #0d2f1d;
+  box-shadow: 0 4px 12px rgba(13, 47, 29, 0.2);
 }
 
 .shell .btn-primary:hover:not(:disabled) {
-  background: linear-gradient(135deg, #0f432b 0%, #082417 100%);
-  border-color: rgba(5, 150, 105, 0.55);
+  background: #14452b;
+  border-color: #14452b;
 }
 
 .shell .btn-secondary {
@@ -2273,9 +2273,9 @@ textarea {
   border-radius: 10px;
   padding: 0 18px;
   font-weight: 600;
-  background: linear-gradient(135deg, #0b3320 0%, #061c12 100%);
+  background: #0d2f1d;
   color: #ffffff;
-  border-color: rgba(5, 150, 105, 0.35);
+  border-color: #0d2f1d;
 }
 
 .project-wizard-shell {
@@ -2753,8 +2753,8 @@ textarea {
   font-weight: 700;
   font-size: 12px;
   gap: 7px;
-  border: 1px solid rgba(5, 150, 105, 0.35);
-  background: linear-gradient(135deg, #0b3320 0%, #061c12 100%);
+  border: 1px solid #0d2f1d;
+  background: #0d2f1d;
   color: #ffffff;
 }
 
@@ -4726,7 +4726,7 @@ textarea {
   padding: 0 16px;
   border: none;
   border-radius: 7px;
-  background: linear-gradient(135deg, #0b3320 0%, #061c12 100%);
+  background: #0d2f1d;
   color: #ffffff;
   font-weight: 700;
   cursor: pointer;
@@ -8853,11 +8853,11 @@ textarea {
 }
 
 .settings-nav-item.active {
-  background: linear-gradient(135deg, #0b3320 0%, #061c12 100%);
-  border-color: rgba(77, 255, 160, 0.35);
+  background: #0d2f1d;
+  border-color: #0d2f1d;
   color: #ffffff;
   font-weight: 700;
-  box-shadow: 0 4px 14px rgba(8, 36, 23, 0.18);
+  box-shadow: 0 4px 14px rgba(13, 47, 29, 0.22);
 }
 
 .settings-panel {
@@ -9136,8 +9136,8 @@ textarea {
   }
 
   .settings-nav-item.active {
-    border-color: rgba(77, 255, 160, 0.35);
-    background: linear-gradient(135deg, #0b3320 0%, #061c12 100%);
+    border-color: #0d2f1d;
+    background: #0d2f1d;
     color: #ffffff;
   }
 
@@ -10656,24 +10656,24 @@ input[type="file"]:hover::-webkit-file-upload-button {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  background: linear-gradient(135deg, #0b3320 0%, #061c12 100%);
+  background: #0d2f1d;
   color: #ffffff;
-  border: 1px solid rgba(5, 150, 105, 0.35);
+  border: 1px solid #0d2f1d;
   padding: 8px 18px;
   border-radius: 8px;
   font-size: 12px;
   font-weight: 600;
   cursor: pointer;
   transition: all 0.2s ease;
-  box-shadow: 0 4px 12px rgba(8, 36, 23, 0.16);
+  box-shadow: 0 4px 12px rgba(13, 47, 29, 0.2);
 }
 
 .brand-dna-pdf-action-btn:hover:not(:disabled) {
-  background: linear-gradient(135deg, #0f432b 0%, #082417 100%);
-  border-color: #059669;
+  background: #14452b;
+  border-color: #14452b;
   color: #ffffff;
   transform: translateY(-1px);
-  box-shadow: 0 6px 16px rgba(8, 36, 23, 0.22);
+  box-shadow: 0 6px 16px rgba(13, 47, 29, 0.26);
 }
 
 .brand-dna-pdf-action-btn:disabled {

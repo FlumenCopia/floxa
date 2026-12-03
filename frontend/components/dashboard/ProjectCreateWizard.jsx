@@ -632,7 +632,7 @@ export default function ProjectCreateWizard({ onClose, onProjectCreated }) {
                     textDecoration: "none",
                     fontSize: "12px",
                     padding: "8px 14px",
-                    backgroundColor: "#082417",
+                    backgroundColor: "#0d2f1d",
                     color: "#ffffff",
                     borderRadius: "6px",
                     fontWeight: 700,
