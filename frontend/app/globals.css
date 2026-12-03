@@ -1059,6 +1059,8 @@ textarea {
   display: flex;
   flex-direction: column;
   overflow: hidden;
+  position: relative;
+  background: url("/client-design/Pure%20White%20Luminous%20Glow.png") center / cover no-repeat, #ffffff;
 }
 
 .mobile-tabbar {
