@@ -151,10 +151,10 @@ textarea {
   height: 100vh;
   margin: 0;
   z-index: -2;
-  background: url("/client-design/banner1.png") center / cover no-repeat;
+  background: url("/client-design/banner2.png") center / cover no-repeat;
   background-attachment: fixed;
-  opacity: 0.95;
-  filter: brightness(1.1) contrast(1.12) saturate(1.2);
+  opacity: 1;
+  filter: brightness(1.04) contrast(1.06) saturate(1.05);
   pointer-events: none;
 }
 
@@ -172,24 +172,21 @@ textarea {
 
 .login-card {
   position: relative;
-  width: min(1060px, 92vw);
-  min-height: 560px;
+  width: min(1040px, 86vw);
+  min-height: 540px;
   display: flex;
   align-items: center;
   justify-content: center;
   padding: clamp(64px, 7vw, 96px) clamp(44px, 6vw, 84px);
   overflow: hidden;
   border: 1px solid rgba(255, 255, 255, 0.14);
-  border-left: none;
-  border-right: none;
   border-radius: 44px;
-  background: linear-gradient(135deg, rgba(255, 255, 255, 0.05) 0%, rgba(255, 255, 255, 0.01) 40%), rgba(0, 0, 0, 0.35);
-  backdrop-filter: blur(28px) saturate(130%) brightness(0.96);
-  -webkit-backdrop-filter: blur(28px) saturate(130%) brightness(0.96);
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.025) 0%, rgba(0, 8, 5, 0.28) 100%);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
   box-shadow:
-    0 40px 100px rgba(0, 0, 0, 0.7),
-    inset 0 1px 1px rgba(255, 255, 255, 0.18),
-    inset 0 -1px 1px rgba(0, 0, 0, 0.5);
+    0 32px 90px rgba(0, 0, 0, 0.6),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08);
   transition:
     width 1.15s cubic-bezier(0.16, 1, 0.3, 1),
     min-height 1.15s cubic-bezier(0.16, 1, 0.3, 1),
@@ -9760,7 +9757,11 @@ section:not(.client-welcome-stage)::after,
 /* ============================================================
    SAME CARD STYLE (RADIUS, FROSTED GLASS SEPARATED BY CONTEXT)
    ============================================================ */
-.login-card,
+.login-card {
+  border-radius: 44px !important;
+  border: 1px solid rgba(255, 255, 255, 0.14) !important;
+}
+
 .client-welcome-glass {
   border-radius: 44px !important;
   border-left: none !important;
@@ -9867,7 +9868,10 @@ section:not(.client-welcome-stage)::after,
 
 @media (max-width: 900px) {
 
-  .login-card,
+  .login-card {
+    border-radius: 36px !important;
+  }
+
   .client-welcome-glass {
     border-radius: 36px !important;
   }
@@ -9875,7 +9879,10 @@ section:not(.client-welcome-stage)::after,
 
 @media (max-width: 600px) {
 
-  .login-card,
+  .login-card {
+    border-radius: 28px !important;
+  }
+
   .client-welcome-glass {
     border-radius: 28px !important;
   }
