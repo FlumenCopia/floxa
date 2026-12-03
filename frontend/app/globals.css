@@ -79,7 +79,6 @@ textarea {
    SHARED AMBIENT ANIMATED LIQUID BACKGROUND (ONE PLACE FOR ALL)
    ============================================================ */
 .floxa-ambient-bg,
-#login-screen,
 .client-portal-shell,
 .cp-screen,
 .shell {
@@ -90,7 +89,6 @@ textarea {
 }
 
 .floxa-ambient-bg::before,
-#login-screen::before,
 .client-portal-shell::before,
 .cp-screen::before,
 .shell::before {
@@ -110,7 +108,6 @@ textarea {
 }
 
 .floxa-ambient-bg::after,
-#login-screen::after,
 .client-portal-shell::after,
 .cp-screen::after,
 .shell::after {
@@ -133,12 +130,44 @@ textarea {
 }
 
 #login-screen {
+  position: relative;
+  isolation: isolate;
+  background: #000704;
+  overflow-x: hidden;
   min-height: 100dvh;
   width: 100%;
   display: flex;
   align-items: center;
   justify-content: center;
   padding: clamp(24px, 4vw, 40px);
+}
+
+#login-screen::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  margin: 0;
+  z-index: -2;
+  background: url("/client-design/banner1.png") center / cover no-repeat;
+  background-attachment: fixed;
+  opacity: 0.95;
+  filter: brightness(1.1) contrast(1.12) saturate(1.2);
+  pointer-events: none;
+}
+
+#login-screen::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background:
+    radial-gradient(circle at 50% 35%, rgba(77, 255, 160, 0.12), transparent 55%),
+    radial-gradient(circle at 50% 50%, rgba(0, 15, 8, 0.12), rgba(0, 7, 4, 0.55)),
+    linear-gradient(180deg, rgba(0, 10, 6, 0.08) 0%, rgba(0, 7, 4, 0.48) 100%);
+  pointer-events: none;
 }
 
 .login-card {
@@ -154,11 +183,11 @@ textarea {
   border-left: none;
   border-right: none;
   border-radius: 44px;
-  background: linear-gradient(135deg, rgba(8, 28, 19, 0.95) 0%, rgba(4, 18, 12, 0.96) 100%);
-  backdrop-filter: blur(24px) saturate(140%);
-  -webkit-backdrop-filter: blur(24px) saturate(140%);
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.05) 0%, rgba(255, 255, 255, 0.01) 40%), rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(28px) saturate(130%) brightness(0.96);
+  -webkit-backdrop-filter: blur(28px) saturate(130%) brightness(0.96);
   box-shadow:
-    0 32px 80px rgba(0, 0, 0, 0.28),
+    0 40px 100px rgba(0, 0, 0, 0.7),
     inset 0 1px 1px rgba(255, 255, 255, 0.18),
     inset 0 -1px 1px rgba(0, 0, 0, 0.5);
   transition:
