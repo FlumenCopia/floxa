@@ -13,6 +13,7 @@ import {
   X,
 } from "lucide-react";
 import { clientPortalService } from "../../services/clientPortalService";
+import ThemeToggle from "../common/ThemeToggle";
 import "./FontSelectionScreen.css";
 export const GOOGLE_FONTS_CATALOG = [
   // --- Sans-Serif ---
@@ -270,6 +271,7 @@ export function FontSelectionScreen({
 
         {/* Right Actions */}
         <div className="gf-header-right">
+          <ThemeToggle compact />
           <button
             type="button"
             className="gf-header-btn-ghost"

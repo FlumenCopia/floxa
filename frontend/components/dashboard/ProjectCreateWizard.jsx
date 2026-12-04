@@ -469,7 +469,7 @@ export default function ProjectCreateWizard({ onClose, onProjectCreated }) {
             >
               <span>Payment splits - must sum to 100%</span>
               {parsedProjectValue > 0 ? (
-                <span style={{ color: "#082417", fontWeight: 600, fontVariantNumeric: "tabular-nums" }}>
+                <span style={{ color: "var(--text-strong, #082417)", fontWeight: 600, fontVariantNumeric: "tabular-nums" }}>
                   Total: {formatRs(parsedProjectValue)}
                 </span>
               ) : null}
@@ -482,7 +482,7 @@ export default function ProjectCreateWizard({ onClose, onProjectCreated }) {
                 >
                   <span>Advance (%)</span>
                   {parsedProjectValue > 0 ? (
-                    <span style={{ color: "#082417", fontWeight: 600, fontVariantNumeric: "tabular-nums" }}>
+                    <span style={{ color: "var(--text-strong, #082417)", fontWeight: 600, fontVariantNumeric: "tabular-nums" }}>
                       {formatRs(milestoneAmounts.advance)}
                     </span>
                   ) : null}
@@ -504,7 +504,7 @@ export default function ProjectCreateWizard({ onClose, onProjectCreated }) {
                 >
                   <span>Mid (%)</span>
                   {parsedProjectValue > 0 ? (
-                    <span style={{ color: "#082417", fontWeight: 600, fontVariantNumeric: "tabular-nums" }}>
+                    <span style={{ color: "var(--text-strong, #082417)", fontWeight: 600, fontVariantNumeric: "tabular-nums" }}>
                       {formatRs(milestoneAmounts.mid)}
                     </span>
                   ) : null}
@@ -526,7 +526,7 @@ export default function ProjectCreateWizard({ onClose, onProjectCreated }) {
                 >
                   <span>Final (%)</span>
                   {parsedProjectValue > 0 ? (
-                    <span style={{ color: "#082417", fontWeight: 600, fontVariantNumeric: "tabular-nums" }}>
+                    <span style={{ color: "var(--text-strong, #082417)", fontWeight: 600, fontVariantNumeric: "tabular-nums" }}>
                       {formatRs(milestoneAmounts.final)}
                     </span>
                   ) : null}
@@ -554,7 +554,7 @@ export default function ProjectCreateWizard({ onClose, onProjectCreated }) {
             ) : null}
 
             {formData.advance === "" ? (
-              <div style={{ fontSize: "12px", color: "#466556", marginTop: "8px" }}>
+              <div style={{ fontSize: "12px", color: "var(--text-muted, #466556)", marginTop: "8px" }}>
                 Type your Advance percentage — Mid and Final will auto-calculate to 100%.
               </div>
             ) : null}
@@ -613,14 +613,14 @@ export default function ProjectCreateWizard({ onClose, onProjectCreated }) {
                   margin: "12px 0",
                   padding: "14px 16px",
                   borderRadius: "8px",
-                  backgroundColor: "rgba(220, 38, 38, 0.08)",
+                  backgroundColor: "var(--danger-soft, rgba(220, 38, 38, 0.08))",
                   border: "1px solid rgba(220, 38, 38, 0.28)",
                   display: "flex",
                   flexDirection: "column",
                   gap: "8px",
                 }}
               >
-                <div style={{ color: "#dc2626", fontSize: "12px", fontWeight: 600 }}>
+                <div style={{ color: "var(--danger, #dc2626)", fontSize: "12px", fontWeight: 600 }}>
                   {subscriptionLimitError.detail || "You have reached your subscription plan limits."}
                 </div>
                 <a
@@ -632,8 +632,8 @@ export default function ProjectCreateWizard({ onClose, onProjectCreated }) {
                     textDecoration: "none",
                     fontSize: "12px",
                     padding: "8px 14px",
-                    backgroundColor: "#0d2f1d",
-                    color: "#ffffff",
+                    backgroundColor: "var(--accent, #0d2f1d)",
+                    color: "var(--accent-fg, #ffffff)",
                     borderRadius: "6px",
                     fontWeight: 700,
                     width: "fit-content",

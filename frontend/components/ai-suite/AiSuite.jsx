@@ -467,7 +467,7 @@ export default function AiSuite() {
                         <span
                           className="ai-suite-tool-runs"
                           style={{
-                            color: isLocked ? "#dc2626" : "#059669",
+                            color: isLocked ? "var(--danger, #dc2626)" : "var(--neon, #059669)",
                             fontWeight: 600,
                           }}
                         >
@@ -490,8 +490,8 @@ export default function AiSuite() {
                         }}
                         style={{
                           borderColor: "rgba(217, 119, 6, 0.45)",
-                          color: "#b45309",
-                          background: "rgba(245, 158, 11, 0.12)",
+                          color: "var(--amber, #b45309)",
+                          background: "var(--amber-soft, rgba(245, 158, 11, 0.12))",
                           display: "inline-flex",
                           alignItems: "center",
                           gap: "6px",
@@ -531,11 +531,11 @@ export default function AiSuite() {
                   type="button"
                   onClick={handleCopyOutput}
                   style={{
-                    background: "rgba(8, 36, 23, 0.05)",
-                    border: "1px solid rgba(8, 36, 23, 0.16)",
+                    background: "var(--surface-subtle, rgba(8, 36, 23, 0.05))",
+                    border: "1px solid var(--border2, rgba(8, 36, 23, 0.16))",
                     borderRadius: "8px",
                     padding: "6px 14px",
-                    color: copied ? "#059669" : "#082417",
+                    color: copied ? "var(--neon, #059669)" : "var(--text-strong, #082417)",
                     fontSize: "12px",
                     cursor: "pointer",
                     display: "inline-flex",

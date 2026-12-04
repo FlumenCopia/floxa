@@ -1217,3 +1217,79 @@
     font-size: 13px;
   }
 }
+
+/* Light View Support for Client Portal Floating Chat Widget */
+html[data-theme="light"] .floxa-client-chat-trigger-btn {
+  background: #0d2f1d !important;
+  border-color: #0d2f1d !important;
+  color: #ffffff !important;
+  box-shadow: 0 12px 28px rgba(13, 47, 29, 0.28) !important;
+}
+
+html[data-theme="light"] .floxa-client-chat-trigger-btn:hover {
+  background: #14452b !important;
+  border-color: #14452b !important;
+}
+
+html[data-theme="light"] .floxa-client-chat-overlay:not(.is-docked-overlay) {
+  background: rgba(8, 36, 23, 0.45);
+}
+
+html[data-theme="light"] .floxa-client-chat-modal {
+  background: rgba(255, 255, 255, 0.98) !important;
+  border-color: rgba(8, 36, 23, 0.16) !important;
+  box-shadow: 0 24px 60px rgba(8, 36, 23, 0.22) !important;
+  color: #082417;
+}
+
+html[data-theme="light"] .floxa-client-chat-header,
+html[data-theme="light"] .floxa-client-chat-composer {
+  background: rgba(246, 250, 248, 0.96) !important;
+  border-color: rgba(8, 36, 23, 0.12) !important;
+}
+
+html[data-theme="light"] .floxa-client-chat-name {
+  color: #082417;
+}
+
+html[data-theme="light"] .floxa-client-chat-status {
+  color: #059669;
+}
+
+html[data-theme="light"] .floxa-client-chat-close-btn,
+html[data-theme="light"] .floxa-client-chat-header-btn {
+  color: #466556;
+}
+
+html[data-theme="light"] .floxa-client-chat-close-btn:hover {
+  color: #082417;
+  background: rgba(8, 36, 23, 0.08);
+}
+
+html[data-theme="light"] .floxa-client-chat-body {
+  background: #f3f6f4;
+}
+
+html[data-theme="light"] .floxa-client-bubble-row.outgoing .floxa-client-bubble {
+  background: #0d2f1d;
+  color: #ffffff;
+}
+
+html[data-theme="light"] .floxa-client-bubble-row.incoming .floxa-client-bubble {
+  background: #ffffff;
+  color: #082417;
+  border: 1px solid rgba(8, 36, 23, 0.12);
+  box-shadow: 0 2px 8px rgba(8, 36, 23, 0.06);
+}
+
+html[data-theme="light"] .floxa-client-bubble-sender {
+  color: #059669;
+}
+
+html[data-theme="light"] .floxa-client-chat-input-wrap,
+html[data-theme="light"] .floxa-client-chat-composer input,
+html[data-theme="light"] .floxa-client-chat-composer textarea {
+  background: #ffffff !important;
+  color: #082417 !important;
+  border-color: rgba(8, 36, 23, 0.16) !important;
+}

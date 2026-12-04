@@ -4,6 +4,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { clientPortalService } from "../../services/clientPortalService";
 import { supportSocket } from "../../services/supportSocketService";
 import ProtectedAssetImage from "../common/ProtectedAssetImage";
+import ThemeToggle from "../common/ThemeToggle";
 import { downloadProtectedAsset, fetchProtectedAssetBlob } from "@/lib/api";
 import { showError, showSuccess } from "@/lib/toast";
 import { Bell, Clock, FileText, Compass, AlertTriangle, Calendar, CalendarCheck, Check, X } from "lucide-react";
@@ -1442,9 +1443,9 @@ export function ClientDashboard({ project, onNext, onSignOut, onProjectRefresh }
                 gap: "6px",
                 padding: "6px 14px",
                 borderRadius: "999px",
-                background: "rgba(239, 68, 68, 0.16)",
-                border: "1px solid rgba(239, 68, 68, 0.45)",
-                color: "#f87171",
+                background: "var(--danger-soft, rgba(220, 38, 38, 0.14))",
+                border: "1px solid rgba(220, 38, 38, 0.42)",
+                color: "var(--danger, #dc2626)",
                 fontSize: "12px",
                 fontWeight: 600,
               }}
@@ -1462,9 +1463,9 @@ export function ClientDashboard({ project, onNext, onSignOut, onProjectRefresh }
                 gap: "6px",
                 padding: "6px 14px",
                 borderRadius: "999px",
-                background: "rgba(16, 185, 129, 0.12)",
-                border: "1px solid rgba(16, 185, 129, 0.35)",
-                color: "#4ade80",
+                background: "var(--accent-soft, rgba(5, 150, 105, 0.12))",
+                border: "1px solid var(--accent-border, rgba(5, 150, 105, 0.32))",
+                color: "var(--accent-text, #065f46)",
                 fontSize: "12px",
                 fontWeight: 600,
               }}
@@ -1481,6 +1482,7 @@ export function ClientDashboard({ project, onNext, onSignOut, onProjectRefresh }
               </span>
             </div>
           ) : null}
+          <ThemeToggle compact />
           <button
             type="button"
             className="client-guide-btn"

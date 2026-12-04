@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from "next";
+import Script from "next/script";
 import ToastProvider from "./ToastProvider";
 import PwaProvider from "./PwaProvider";
 import "./globals.css";
@@ -39,8 +40,11 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="h-full antialiased">
+    <html lang="en" data-theme="light" suppressHydrationWarning className="h-full antialiased">
       <body className="min-h-full flex flex-col">
+        <Script id="floxa-theme-init" strategy="beforeInteractive">
+          {`(function(){try{var t=localStorage.getItem("floxa_theme");var next=(t==="night"||t==="dark")?"night":"light";document.documentElement.setAttribute("data-theme",next);document.documentElement.style.colorScheme=next==="night"?"dark":"light";}catch(e){document.documentElement.setAttribute("data-theme","light");document.documentElement.style.colorScheme="light";}})();`}
+        </Script>
         {children}
         <ToastProvider />
         <PwaProvider />

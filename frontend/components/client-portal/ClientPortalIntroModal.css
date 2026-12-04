@@ -347,3 +347,93 @@
     display: none;
   }
 }
+
+/* Light View Support for Client Portal Guide & Trigger */
+html[data-theme="light"] .client-intro-backdrop {
+  background: rgba(8, 36, 23, 0.5);
+}
+
+html[data-theme="light"] .client-intro-card {
+  background: rgba(255, 255, 255, 0.98);
+  border-color: rgba(8, 36, 23, 0.16);
+  box-shadow: 0 24px 56px rgba(8, 36, 23, 0.22);
+  color: #082417;
+}
+
+html[data-theme="light"] .client-intro-step-pill,
+html[data-theme="light"] .client-guide-btn {
+  background: rgba(5, 150, 105, 0.10);
+  border-color: rgba(5, 150, 105, 0.28);
+  color: #065f46;
+}
+
+html[data-theme="light"] .client-guide-btn:hover {
+  background: rgba(5, 150, 105, 0.18);
+  border-color: #059669;
+  color: #044e3a;
+}
+
+html[data-theme="light"] .client-intro-step-category,
+html[data-theme="light"] .client-intro-title,
+html[data-theme="light"] .client-intro-item,
+html[data-theme="light"] .client-intro-note strong {
+  color: #082417;
+}
+
+html[data-theme="light"] .client-intro-subtitle,
+html[data-theme="light"] .client-intro-counter,
+html[data-theme="light"] .client-intro-skip-btn,
+html[data-theme="light"] .client-intro-btn-back {
+  color: #466556;
+}
+
+html[data-theme="light"] .client-intro-skip-btn,
+html[data-theme="light"] .client-intro-btn-back {
+  border-color: rgba(8, 36, 23, 0.18);
+}
+
+html[data-theme="light"] .client-intro-skip-btn:hover,
+html[data-theme="light"] .client-intro-btn-back:hover {
+  background: rgba(8, 36, 23, 0.06);
+  border-color: rgba(8, 36, 23, 0.3);
+  color: #082417;
+}
+
+html[data-theme="light"] .client-intro-section {
+  background: rgba(8, 36, 23, 0.035);
+  border-color: rgba(8, 36, 23, 0.12);
+}
+
+html[data-theme="light"] .client-intro-section-title,
+html[data-theme="light"] .client-intro-item-num,
+html[data-theme="light"] .client-intro-note {
+  color: #065f46;
+}
+
+html[data-theme="light"] .client-intro-item-num {
+  background: rgba(5, 150, 105, 0.12);
+  border-color: rgba(5, 150, 105, 0.28);
+}
+
+html[data-theme="light"] .client-intro-note {
+  border-left-color: #059669;
+  background: rgba(5, 150, 105, 0.08);
+}
+
+html[data-theme="light"] .client-intro-footer {
+  border-top-color: rgba(8, 36, 23, 0.12);
+}
+
+html[data-theme="light"] .client-intro-dot {
+  background: rgba(8, 36, 23, 0.18);
+}
+
+html[data-theme="light"] .client-intro-dot.active,
+html[data-theme="light"] .client-intro-btn-next {
+  background: #0d2f1d;
+  color: #ffffff;
+}
+
+html[data-theme="light"] .client-intro-btn-next:hover {
+  background: #14452b;
+}

@@ -1,4 +1,3 @@
-:root,
 .client-portal-shell,
 .cp-screen {
   --floxa-text: #f0f7f4;
@@ -7,6 +6,16 @@
   --floxa-deep: #0a1912;
   --floxa-neon: #4dffa0;
   --glass-border: rgba(137, 172, 160, 0.16);
+}
+
+html[data-theme="light"] .client-portal-shell:not(:has(.client-welcome-stage)),
+html[data-theme="light"] .cp-screen {
+  --floxa-text: #082417;
+  --floxa-muted: #466556;
+  --floxa-dim: rgba(8, 36, 23, 0.56);
+  --floxa-deep: #f3f6f4;
+  --floxa-neon: #059669;
+  --glass-border: rgba(8, 36, 23, 0.14);
 }
 
 .client-portal-shell {
@@ -6830,4 +6839,386 @@ td {
   color: rgba(163, 196, 182, 0.65);
   letter-spacing: 0.04em;
   word-break: break-all;
+}
+
+/* ==========================================================================
+   LIGHT VIEW SUPPORT FOR CLIENT PORTAL WORKSPACE SCREENS
+   (Keeps Splash/Login hero studio dark while lighting Profile/Discovery/Dashboard)
+   ========================================================================== */
+html[data-theme="light"] .client-portal-shell:not(:has(.client-welcome-stage)),
+html[data-theme="light"] .cp-screen {
+  background: #f3f6f4 !important;
+  color: #082417 !important;
+}
+
+html[data-theme="light"] .client-portal-shell:not(:has(.client-welcome-stage))::before,
+html[data-theme="light"] .cp-screen::before {
+  background-image: url("/client-design/Pure%20White%20Luminous%20Glow.png") !important;
+  opacity: 1 !important;
+  filter: none !important;
+}
+
+html[data-theme="light"] .client-portal-shell:not(:has(.client-welcome-stage))::after,
+html[data-theme="light"] .cp-screen::after {
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.25) 0%, rgba(243, 246, 244, 0.35) 100%) !important;
+}
+
+html[data-theme="light"] .client-portal-shell:not(:has(.client-welcome-stage)) .client-small-logo-img,
+html[data-theme="light"] .client-portal-shell:not(:has(.client-welcome-stage)) .client-dashboard-logo-img {
+  filter: brightness(0);
+}
+
+html[data-theme="light"] .client-dashboard-topbar {
+  background: rgba(255, 255, 255, 0.88);
+  border-bottom-color: rgba(8, 36, 23, 0.10);
+}
+
+html[data-theme="light"] .client-dashboard-content-section {
+  background: rgba(255, 255, 255, 0.72);
+  border-right-color: rgba(8, 36, 23, 0.10);
+  scrollbar-color: rgba(8, 36, 23, 0.22) transparent;
+}
+
+html[data-theme="light"] .client-dashboard-header p,
+html[data-theme="light"] .client-dashboard-project p,
+html[data-theme="light"] .client-profile-form-panel p,
+html[data-theme="light"] .client-discovery-content > p,
+html[data-theme="light"] .client-review-section article span,
+html[data-theme="light"] .client-journey-card small,
+html[data-theme="light"] .client-card-number,
+html[data-theme="light"] .client-notification-head span,
+html[data-theme="light"] .client-notification-empty,
+html[data-theme="light"] .client-notification-empty span,
+html[data-theme="light"] .client-notification-item small,
+html[data-theme="light"] .client-panel-heading span,
+html[data-theme="light"] .client-panel-grid p,
+html[data-theme="light"] .client-panel-stack p,
+html[data-theme="light"] .client-agreement-summary p,
+html[data-theme="light"] .client-agreement-meta-item span,
+html[data-theme="light"] .client-delivery-empty p,
+html[data-theme="light"] .client-delivery-signoff-info p,
+html[data-theme="light"] .client-payment-meta,
+html[data-theme="light"] .client-payment-amount-label,
+html[data-theme="light"] .client-persona-grid span,
+html[data-theme="light"] .client-specimen-subtext,
+html[data-theme="light"] .client-specimen-title {
+  color: #466556;
+}
+
+html[data-theme="light"] .client-dashboard-project h1,
+html[data-theme="light"] .client-dashboard-orb strong,
+html[data-theme="light"] .client-profile-form-panel h1,
+html[data-theme="light"] .client-discovery-content h2,
+html[data-theme="light"] .client-review-content h1,
+html[data-theme="light"] .client-review-section h2,
+html[data-theme="light"] .client-review-section article strong,
+html[data-theme="light"] .client-panel-heading h2,
+html[data-theme="light"] .client-panel-grid h3,
+html[data-theme="light"] .client-panel-stack h3,
+html[data-theme="light"] .client-agreement-summary h3,
+html[data-theme="light"] .client-agreement-meta-item strong,
+html[data-theme="light"] .client-delivery-section h3,
+html[data-theme="light"] .client-delivery-empty h3,
+html[data-theme="light"] .client-delivery-signoff-info h3,
+html[data-theme="light"] .client-payment-title,
+html[data-theme="light"] .client-payment-amount,
+html[data-theme="light"] .client-notification-head strong,
+html[data-theme="light"] .client-notification-empty strong,
+html[data-theme="light"] .client-notification-item strong,
+html[data-theme="light"] .client-slider-label-left,
+html[data-theme="light"] .client-slider-label-right,
+html[data-theme="light"] .client-specimen-sentence,
+html[data-theme="light"] .client-font-name-preview {
+  color: #082417;
+}
+
+html[data-theme="light"] .client-dashboard-kicker,
+html[data-theme="light"] .client-panel-heading-kicker,
+html[data-theme="light"] .client-specimen-title strong,
+html[data-theme="light"] .client-specimen-shuffle-btn,
+html[data-theme="light"] .client-font-check {
+  color: #065f46;
+}
+
+html[data-theme="light"] .client-dashboard-actions button,
+html[data-theme="light"] .client-panel-heading button,
+html[data-theme="light"] .client-panel-close-btn,
+html[data-theme="light"] .client-review-section-head button,
+html[data-theme="light"] .client-panel-action.secondary,
+html[data-theme="light"] .client-form-actions button:first-child:not(:last-child),
+html[data-theme="light"] .client-discovery-actions button:first-child {
+  background: rgba(8, 36, 23, 0.05);
+  border-color: rgba(8, 36, 23, 0.18);
+  color: #082417;
+  box-shadow: none;
+}
+
+html[data-theme="light"] .client-dashboard-actions button:hover,
+html[data-theme="light"] .client-panel-heading button:hover,
+html[data-theme="light"] .client-panel-close-btn:hover,
+html[data-theme="light"] .client-review-section-head button:hover,
+html[data-theme="light"] .client-panel-action.secondary:hover,
+html[data-theme="light"] .client-form-actions button:first-child:not(:last-child):hover,
+html[data-theme="light"] .client-discovery-actions button:first-child:hover {
+  background: rgba(8, 36, 23, 0.10);
+  border-color: rgba(8, 36, 23, 0.34);
+  color: #04130c;
+  box-shadow: none;
+}
+
+html[data-theme="light"] .client-form-actions button:last-child,
+html[data-theme="light"] .client-discovery-actions button:last-child,
+html[data-theme="light"] .client-review-submit-wrap button,
+html[data-theme="light"] .client-panel-action:not(.secondary),
+html[data-theme="light"] .client-delivery-signoff-btn,
+html[data-theme="light"] .client-payment-pay-btn {
+  background: #0d2f1d;
+  border-color: #0d2f1d;
+  color: #ffffff;
+  box-shadow: 0 6px 18px rgba(13, 47, 29, 0.22);
+}
+
+html[data-theme="light"] .client-form-actions button:last-child:hover,
+html[data-theme="light"] .client-discovery-actions button:last-child:hover,
+html[data-theme="light"] .client-review-submit-wrap button:hover:not(:disabled),
+html[data-theme="light"] .client-panel-action:not(.secondary):hover:not(:disabled),
+html[data-theme="light"] .client-delivery-signoff-btn:hover:not(:disabled),
+html[data-theme="light"] .client-payment-pay-btn:hover {
+  background: #14452b;
+  border-color: #14452b;
+}
+
+html[data-theme="light"] .client-notification-icon svg {
+  stroke: #082417;
+}
+
+html[data-theme="light"] .client-notification-count {
+  background: #0d2f1d;
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.9);
+}
+
+html[data-theme="light"] .client-notification-dropdown {
+  background: rgba(255, 255, 255, 0.98);
+  border-color: rgba(8, 36, 23, 0.16);
+  box-shadow: 0 20px 50px rgba(8, 36, 23, 0.16);
+}
+
+html[data-theme="light"] .client-notification-head {
+  border-bottom-color: rgba(8, 36, 23, 0.10);
+}
+
+html[data-theme="light"] .client-notification-item.unread .client-notification-dot {
+  background: #059669;
+  box-shadow: 0 0 0 4px rgba(5, 150, 105, 0.14);
+}
+
+html[data-theme="light"] .client-dashboard-hero,
+html[data-theme="light"] .client-review-section,
+html[data-theme="light"] .client-payment-card,
+html[data-theme="light"] .client-delivery-file-row,
+html[data-theme="light"] .client-font-specimen-box,
+html[data-theme="light"] .client-font-card {
+  background: rgba(255, 255, 255, 0.92);
+  border-color: rgba(8, 36, 23, 0.14);
+  box-shadow: 0 10px 26px rgba(8, 36, 23, 0.08);
+}
+
+html[data-theme="light"] .client-dashboard-orb {
+  background:
+    conic-gradient(#0d2f1d var(--client-progress), rgba(8, 36, 23, 0.10) 0),
+    #ffffff;
+}
+
+html[data-theme="light"] .client-dashboard-orb > div {
+  background: #f5f9f6;
+}
+
+html[data-theme="light"] .client-dashboard-progress {
+  background: rgba(8, 36, 23, 0.10);
+  box-shadow: none;
+}
+
+html[data-theme="light"] .client-dashboard-progress span {
+  background: #0d2f1d;
+  box-shadow: none;
+}
+
+html[data-theme="light"] .client-dashboard-stage-list,
+html[data-theme="light"] .client-profile-stage-rail div,
+html[data-theme="light"] .client-profile-stage-rail button,
+html[data-theme="light"] .client-profile-stage-rail strong {
+  color: rgba(8, 36, 23, 0.52);
+}
+
+html[data-theme="light"] .client-dashboard-stage-list .complete {
+  color: #365748;
+}
+
+html[data-theme="light"] .client-dashboard-stage-list .active,
+html[data-theme="light"] .client-profile-stage-rail .active strong,
+html[data-theme="light"] .client-rail-stage-btn.active strong {
+  color: #071e13;
+  text-shadow: none;
+}
+
+html[data-theme="light"] .client-dashboard-stage-list button:hover,
+html[data-theme="light"] .client-dashboard-stage-item:hover {
+  color: #071e13;
+  background: rgba(8, 36, 23, 0.07);
+}
+
+html[data-theme="light"] .client-dashboard-stage-list .active span,
+html[data-theme="light"] .client-profile-stage-rail .active span {
+  background: #0d2f1d;
+  box-shadow: none;
+}
+
+html[data-theme="light"] .client-journey-card {
+  color: rgba(8, 36, 23, 0.45);
+}
+
+html[data-theme="light"] .client-journey-card.available {
+  color: #082417;
+}
+
+html[data-theme="light"] .client-journey-card.available:hover {
+  border-color: #059669;
+}
+
+html[data-theme="light"] .client-panel-heading,
+html[data-theme="light"] .client-workspace-stage-rail {
+  border-color: rgba(8, 36, 23, 0.12);
+}
+
+html[data-theme="light"] .client-line-field input,
+html[data-theme="light"] .client-line-field select,
+html[data-theme="light"] .floxa-input,
+html[data-theme="light"] .client-concept-feedback-box textarea,
+html[data-theme="light"] .client-discovery-screen input,
+html[data-theme="light"] .client-discovery-screen textarea,
+html[data-theme="light"] .client-discovery-screen select {
+  background: rgba(255, 255, 255, 0.94);
+  color: #082417;
+  border-color: rgba(8, 36, 23, 0.18);
+}
+
+html[data-theme="light"] .client-line-field input::placeholder,
+html[data-theme="light"] .floxa-input::placeholder,
+html[data-theme="light"] .client-concept-feedback-box textarea::placeholder {
+  color: #6b887a;
+}
+
+html[data-theme="light"] .client-ticks-slider::-webkit-slider-runnable-track {
+  background: repeating-linear-gradient(
+    to right,
+    rgba(8, 36, 23, 0.34) 0px,
+    rgba(8, 36, 23, 0.34) 2px,
+    transparent 2px,
+    transparent 7px
+  );
+}
+
+html[data-theme="light"] .client-ticks-slider::-moz-range-track {
+  background: repeating-linear-gradient(
+    to right,
+    rgba(8, 36, 23, 0.34) 0px,
+    rgba(8, 36, 23, 0.34) 2px,
+    transparent 2px,
+    transparent 7px
+  );
+}
+
+html[data-theme="light"] .floxa-chip,
+html[data-theme="light"] .client-persona-grid button {
+  background: rgba(255, 255, 255, 0.88);
+  border-color: rgba(8, 36, 23, 0.16);
+  color: #365748;
+}
+
+html[data-theme="light"] .floxa-chip:hover {
+  border-color: rgba(8, 36, 23, 0.35);
+  color: #082417;
+}
+
+html[data-theme="light"] .floxa-chip.active,
+html[data-theme="light"] .client-persona-grid button.active,
+html[data-theme="light"] .client-font-card.selected {
+  background: rgba(5, 150, 105, 0.12);
+  border-color: #059669;
+  color: #065f46;
+  box-shadow: 0 4px 14px rgba(5, 150, 105, 0.14);
+}
+
+html[data-theme="light"] .client-offcanvas-toggle-btn {
+  color: #082417;
+}
+
+html[data-theme="light"] .client-offcanvas-toggle-btn:hover {
+  background: rgba(8, 36, 23, 0.08);
+}
+
+html[data-theme="light"] .client-offcanvas-toggle-btn svg {
+  stroke: #082417;
+}
+
+html[data-theme="light"] .client-offcanvas-toggle-btn:hover svg {
+  stroke: #0d2f1d;
+}
+
+@media (max-width: 1024px) {
+  html[data-theme="light"] .client-offcanvas-backdrop {
+    background: rgba(8, 36, 23, 0.45);
+  }
+
+  html[data-theme="light"] .client-dashboard-visual-panel,
+  html[data-theme="light"] .client-profile-visual-panel {
+    background: rgba(248, 251, 249, 0.98) !important;
+    border-left-color: rgba(8, 36, 23, 0.14) !important;
+    box-shadow: -16px 0 44px rgba(8, 36, 23, 0.18) !important;
+  }
+
+  html[data-theme="light"] .client-offcanvas-close-btn {
+    border-color: rgba(8, 36, 23, 0.18);
+    background: rgba(8, 36, 23, 0.06);
+    color: #082417;
+  }
+}
+
+html[data-theme="light"] .client-help-trigger-btn {
+  background: rgba(8, 36, 23, 0.06);
+  border-color: rgba(8, 36, 23, 0.18);
+  color: #082417;
+}
+
+html[data-theme="light"] .client-signout-overlay {
+  background: rgba(8, 36, 23, 0.48);
+}
+
+html[data-theme="light"] .client-signout-card {
+  background: rgba(255, 255, 255, 0.98);
+  border-color: rgba(8, 36, 23, 0.16);
+  box-shadow: 0 24px 60px rgba(8, 36, 23, 0.22);
+  color: #082417;
+}
+
+html[data-theme="light"] .client-signout-title {
+  color: #082417;
+}
+
+html[data-theme="light"] .client-signout-text {
+  color: #466556;
+}
+
+html[data-theme="light"] .client-signout-btn-cancel {
+  background: rgba(8, 36, 23, 0.05);
+  color: #082417;
+  border-color: rgba(8, 36, 23, 0.16);
+}
+
+html[data-theme="light"] .client-signout-btn-confirm {
+  background: #0d2f1d;
+  color: #ffffff;
+  box-shadow: 0 4px 16px rgba(13, 47, 29, 0.24);
 }

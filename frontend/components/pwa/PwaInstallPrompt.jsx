@@ -90,10 +90,10 @@ export default function PwaInstallPrompt() {
             <div
               className="floxa-logout-icon-wrap"
               style={{
-                background: "rgba(77, 255, 160, 0.12)",
-                borderColor: "rgba(77, 255, 160, 0.35)",
-                color: "#4dffa0",
-                boxShadow: "0 0 24px rgba(77, 255, 160, 0.2)",
+                background: "var(--accent-soft, rgba(5, 150, 105, 0.12))",
+                borderColor: "var(--accent-border, rgba(5, 150, 105, 0.35))",
+                color: "var(--accent-text, #065f46)",
+                boxShadow: "none",
               }}
               aria-hidden="true"
             >

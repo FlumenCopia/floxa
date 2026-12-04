@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { clientPortalService } from "../../services/clientPortalService";
+import ThemeToggle from "../common/ThemeToggle";
 import {
   allSliderDefinitions,
   buildDiscoveryPayload,
@@ -204,8 +205,11 @@ export function DiscoveryReview({
           <div className="client-small-logo">
             <img src="/image/FLOXA_log.png" alt="FLOXA" className="client-small-logo-img" />
           </div>
-          <div>
-            Review & Confirm <span>Before Submit</span>
+          <div style={{ display: "flex", alignItems: "center", gap: "12px" }}>
+            <ThemeToggle compact />
+            <div>
+              Review & Confirm <span>Before Submit</span>
+            </div>
           </div>
         </div>
 

@@ -6,6 +6,7 @@ import { clientPortalService } from "../../services/clientPortalService";
 import { supportSocket } from "../../services/supportSocketService";
 import { showSuccess } from "@/lib/toast";
 import { GOOGLE_FONTS_CATALOG } from "./FontSelectionScreen";
+import ThemeToggle from "../common/ThemeToggle";
 
 const personalityClusters = [
   { min: -3, max: -1.5, name: "Soft Minimalist" },
@@ -1163,6 +1164,7 @@ export function DiscoveryFlow({
                 </button>
               )
             ) : null}
+            <ThemeToggle compact />
             <button
               type="button"
               className="client-guide-btn"

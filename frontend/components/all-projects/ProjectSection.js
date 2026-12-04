@@ -675,20 +675,20 @@ export default function ProjectSection({ isWizardOpen = false, setIsWizardOpen =
                   alignItems: "center",
                   justifyContent: "center",
                   padding: "16px 20px",
-                  borderTop: "1px solid rgba(8, 36, 23, 0.08)",
+                  borderTop: "1px solid var(--border, rgba(8, 36, 23, 0.08))",
                   fontSize: "0.85rem",
-                  color: "#466556",
+                  color: "var(--text-muted, #466556)",
                   minHeight: "50px",
                 }}
               >
                 {isLoadingMore ? (
-                  <div style={{ display: "flex", alignItems: "center", gap: "10px", color: "#059669" }}>
+                  <div style={{ display: "flex", alignItems: "center", gap: "10px", color: "var(--neon, #059669)" }}>
                     <div
                       style={{
                         width: "16px",
                         height: "16px",
-                        border: "2px solid rgba(5, 150, 105, 0.22)",
-                        borderTopColor: "#059669",
+                        border: "2px solid var(--accent-soft, rgba(5, 150, 105, 0.22))",
+                        borderTopColor: "var(--neon, #059669)",
                         borderRadius: "50%",
                         animation: "spin 0.8s linear infinite",
                       }}
@@ -698,7 +698,7 @@ export default function ProjectSection({ isWizardOpen = false, setIsWizardOpen =
                 ) : null}
 
                 {!isLoadingInitial && !isLoadingMore && projects.length > 0 && !hasMore ? (
-                  <span style={{ color: "#466556", fontSize: "0.8rem" }}>
+                  <span style={{ color: "var(--text-muted, #466556)", fontSize: "0.8rem" }}>
                     Showing all {projects.length} {projects.length === 1 ? "project" : "projects"}
                   </span>
                 ) : null}
@@ -710,7 +710,7 @@ export default function ProjectSection({ isWizardOpen = false, setIsWizardOpen =
                     style={{
                       background: "transparent",
                       border: "none",
-                      color: "#059669",
+                      color: "var(--neon, #059669)",
                       fontSize: "0.82rem",
                       cursor: "pointer",
                       textDecoration: "underline",

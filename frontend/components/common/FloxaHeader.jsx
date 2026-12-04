@@ -29,6 +29,7 @@ import {
   Download,
 } from "lucide-react";
 import { usePwaInstall } from "@/lib/pwa";
+import ThemeToggle from "@/components/common/ThemeToggle";
 import { supportSocket } from "@/services/supportSocketService";
 import { webRTCService } from "@/services/webRTCService";
 import { chatService } from "@/services/chatService";
@@ -1153,7 +1154,7 @@ export default function Floxaheader({
                     ? `${consultant.subscription.plan} Tier`
                     : "Free Starter"}
                 </span>
-                <span style={{ fontSize: "11px", color: "#6b7280" }}>• Manage</span>
+                <span style={{ fontSize: "11px", color: "rgba(226, 244, 234, 0.8)" }}>• Manage</span>
               </Link>
             </div>
           </div>
@@ -1197,6 +1198,7 @@ export default function Floxaheader({
             <Compass size={14} strokeWidth={2} />
             <span>Tour</span>
           </button>
+          <ThemeToggle compact />
           <div className="notification-wrap">
             <button
               className="icon-btn"

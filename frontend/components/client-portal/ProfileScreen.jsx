@@ -3,6 +3,7 @@
 import { useCallback, useEffect, useState } from "react";
 import { X } from "lucide-react";
 import { clientPortalService } from "../../services/clientPortalService";
+import ThemeToggle from "../common/ThemeToggle";
 
 const industries = [
   "Branding & Design",
@@ -266,6 +267,7 @@ export function ProfileScreen({
           </div>
 
           <div style={{ display: "flex", alignItems: "center", gap: "10px" }}>
+            <ThemeToggle compact />
             <button
               type="button"
               className="client-guide-btn"

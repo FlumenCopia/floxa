@@ -353,6 +353,124 @@
   color: #044e3a;
 }
 
+html[data-theme="night"] .tour-nav-btn {
+  background: rgba(77, 255, 160, 0.10);
+  border-color: rgba(77, 255, 160, 0.28);
+  color: #4dffa0;
+}
+
+html[data-theme="night"] .tour-nav-btn:hover {
+  background: rgba(77, 255, 160, 0.18);
+  border-color: #4dffa0;
+  color: #ffffff;
+}
+
+/* Light View Onboarding Tour & Welcome Modal */
+html[data-theme="light"] .floxa-tour-spotlight {
+  box-shadow: 0 0 0 9999px rgba(8, 36, 23, 0.56), 0 0 0 2px #059669;
+}
+
+html[data-theme="light"] .floxa-tour-tooltip {
+  background: rgba(255, 255, 255, 0.98);
+  border: 1px solid rgba(8, 36, 23, 0.16);
+  color: #082417;
+  box-shadow: 0 20px 44px rgba(8, 36, 23, 0.22);
+}
+
+html[data-theme="light"] .floxa-tour-tooltip::before {
+  background: rgba(255, 255, 255, 0.98);
+  border-left-color: rgba(8, 36, 23, 0.16);
+  border-bottom-color: rgba(8, 36, 23, 0.16);
+}
+
+html[data-theme="light"] .floxa-tour-badge {
+  background: rgba(5, 150, 105, 0.12);
+  border-color: rgba(5, 150, 105, 0.28);
+  color: #065f46;
+}
+
+html[data-theme="light"] .floxa-tour-skip-btn,
+html[data-theme="light"] .floxa-tour-btn-back {
+  border-color: rgba(8, 36, 23, 0.18);
+  color: #365748;
+}
+
+html[data-theme="light"] .floxa-tour-skip-btn:hover,
+html[data-theme="light"] .floxa-tour-btn-back:hover {
+  background: rgba(8, 36, 23, 0.06);
+  color: #082417;
+}
+
+html[data-theme="light"] .floxa-tour-title,
+html[data-theme="light"] .floxa-tour-tip strong,
+html[data-theme="light"] .floxa-welcome-title {
+  color: #082417;
+}
+
+html[data-theme="light"] .floxa-tour-desc,
+html[data-theme="light"] .floxa-welcome-message,
+html[data-theme="light"] .floxa-welcome-close {
+  color: #466556;
+}
+
+html[data-theme="light"] .floxa-tour-tip {
+  border-left-color: #059669;
+  background: rgba(5, 150, 105, 0.08);
+  color: #065f46;
+}
+
+html[data-theme="light"] .floxa-tour-footer {
+  border-top-color: rgba(8, 36, 23, 0.12);
+}
+
+html[data-theme="light"] .floxa-tour-dot {
+  background: rgba(8, 36, 23, 0.18);
+}
+
+html[data-theme="light"] .floxa-tour-dot.active {
+  background: #0d2f1d;
+}
+
+html[data-theme="light"] .floxa-tour-btn-next,
+html[data-theme="light"] .floxa-welcome-btn-primary {
+  background: #0d2f1d;
+  color: #ffffff;
+}
+
+html[data-theme="light"] .floxa-tour-btn-next:hover,
+html[data-theme="light"] .floxa-welcome-btn-primary:hover {
+  background: #14452b;
+}
+
+html[data-theme="light"] .floxa-welcome-backdrop {
+  background: rgba(8, 36, 23, 0.5);
+}
+
+html[data-theme="light"] .floxa-welcome-card {
+  background: rgba(255, 255, 255, 0.98);
+  border-color: rgba(8, 36, 23, 0.16);
+  box-shadow: 0 24px 56px rgba(8, 36, 23, 0.24);
+}
+
+html[data-theme="light"] .floxa-welcome-subtitle {
+  color: #059669;
+}
+
+html[data-theme="light"] .floxa-welcome-btn-secondary {
+  background: rgba(8, 36, 23, 0.05);
+  border-color: rgba(8, 36, 23, 0.16);
+  color: #082417;
+}
+
+html[data-theme="light"] .floxa-welcome-btn-secondary:hover {
+  background: rgba(8, 36, 23, 0.10);
+  color: #04130c;
+}
+
+html[data-theme="light"] .floxa-welcome-close:hover {
+  color: #082417;
+}
+
 @keyframes floxaFadeIn {
   from { opacity: 0; }
   to { opacity: 1; }
