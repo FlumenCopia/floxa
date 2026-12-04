@@ -12519,6 +12519,9 @@ html[data-theme="night"] .analytics-range-picker select,
 html[data-theme="night"] .ai-suite-project-picker select,
 html[data-theme="night"] .discovery-concept-edit input,
 html[data-theme="night"] .discovery-concept-edit textarea,
+html[data-theme="night"] .discovery-moodboard-fields input,
+html[data-theme="night"] .discovery-moodboard-fields textarea,
+html[data-theme="night"] .discovery-moodboard-inline-edit textarea,
 html[data-theme="night"] .settings-color-input {
   background: rgba(4, 18, 12, 0.86);
   color: #f0f7f4;
@@ -12577,7 +12580,40 @@ html[data-theme="night"] .project-review-row span,
 html[data-theme="night"] .project-wizard-note,
 html[data-theme="night"] .discovery-summary-meta,
 html[data-theme="night"] .discovery-timeline-date,
+html[data-theme="night"] .discovery-timeline-item.idle .discovery-timeline-text,
+html[data-theme="night"] .discovery-timeline-item.idle .discovery-timeline-date,
+html[data-theme="night"] .discovery-info-row span,
+html[data-theme="night"] .discovery-setting-row span,
+html[data-theme="night"] .discovery-section-copy,
+html[data-theme="night"] .discovery-brand-kicker,
+html[data-theme="night"] .discovery-brand-copy,
+html[data-theme="night"] .discovery-mini-label,
+html[data-theme="night"] .discovery-form-date,
+html[data-theme="night"] .discovery-form-label,
+html[data-theme="night"] .discovery-slider-row,
+html[data-theme="night"] .discovery-concept-heading p,
+html[data-theme="night"] .discovery-concept-feedback p,
+html[data-theme="night"] .discovery-concept-meta span,
+html[data-theme="night"] .discovery-concept-edit label span,
+html[data-theme="night"] .discovery-concept-round,
+html[data-theme="night"] .discovery-moodboard-head p,
+html[data-theme="night"] .discovery-moodboard-fields span,
+html[data-theme="night"] .discovery-moodboard-dropzone > span,
+html[data-theme="night"] .discovery-moodboard-dropzone small,
+html[data-theme="night"] .discovery-moodboard-selected-file span,
+html[data-theme="night"] .discovery-moodboard-selected-file small,
 html[data-theme="night"] .discovery-moodboard-empty span,
+html[data-theme="night"] .discovery-moodboard-info p,
+html[data-theme="night"] .discovery-moodboard-inline-edit label span,
+html[data-theme="night"] .discovery-moodboard-shared-pill,
+html[data-theme="night"] .discovery-agreement-summary-item span,
+html[data-theme="night"] .discovery-agreement-copy,
+html[data-theme="night"] .discovery-addon-copy,
+html[data-theme="night"] .discovery-activity-group-label,
+html[data-theme="night"] .discovery-detail-intro,
+html[data-theme="night"] .discovery-activity-time,
+html[data-theme="night"] .discovery-download-cell,
+html[data-theme="night"] .discovery-switcher-chevron,
 html[data-theme="night"] .discovery-empty-desc,
 html[data-theme="night"] .discovery-empty,
 html[data-theme="night"] .discovery-locked-step-status,
@@ -12590,11 +12626,16 @@ html[data-theme="night"] .analytics-acceptance-label,
 html[data-theme="night"] .analytics-module-summary,
 html[data-theme="night"] .analytics-table-card .analytics-card-head span,
 html[data-theme="night"] .airbrush-stat-sub,
+html[data-theme="night"] .ai-suite-project-label,
+html[data-theme="night"] .ai-suite-select-chevron,
+html[data-theme="night"] .ai-suite-live-copy,
 html[data-theme="night"] .ai-suite-tool-description,
+html[data-theme="night"] .ai-suite-tool-meta,
 html[data-theme="night"] .ai-suite-tool-runs,
+html[data-theme="night"] .ai-suite-result-label,
 html[data-theme="night"] .settings-preview-label,
 html[data-theme="night"] .form-hint {
-  color: #89aca0;
+  color: #9bc0b0;
 }
 
 html[data-theme="night"] .kpi-value,
@@ -12612,8 +12653,31 @@ html[data-theme="night"] .project-review-row strong,
 html[data-theme="night"] .discovery-summary-title,
 html[data-theme="night"] .discovery-panel-title,
 html[data-theme="night"] .discovery-timeline-text,
+html[data-theme="night"] .discovery-progress-ring,
+html[data-theme="night"] .discovery-progress-ring span,
+html[data-theme="night"] .discovery-payment-pill,
+html[data-theme="night"] .discovery-payment-name,
+html[data-theme="night"] .discovery-payment-meta strong,
+html[data-theme="night"] .discovery-info-row strong,
+html[data-theme="night"] .discovery-setting-row strong,
+html[data-theme="night"] .discovery-brand-title,
+html[data-theme="night"] .discovery-mini-value,
+html[data-theme="night"] .discovery-form-value,
+html[data-theme="night"] .discovery-concept-heading h3,
+html[data-theme="night"] .discovery-moodboard-dropzone strong,
+html[data-theme="night"] .discovery-moodboard-selected-file strong,
+html[data-theme="night"] .discovery-moodboard-empty strong,
+html[data-theme="night"] .discovery-moodboard-info h3,
 html[data-theme="night"] .discovery-moodboard-body h3,
 html[data-theme="night"] .discovery-concept-body h3,
+html[data-theme="night"] .discovery-file-name,
+html[data-theme="night"] .discovery-agreement-summary-item strong,
+html[data-theme="night"] .discovery-agreement-history h3,
+html[data-theme="night"] .discovery-agreement-history li,
+html[data-theme="night"] .discovery-agreement-title,
+html[data-theme="night"] .discovery-addon-title,
+html[data-theme="night"] .discovery-detail-item p,
+html[data-theme="night"] .discovery-activity-text,
 html[data-theme="night"] .discovery-locked-step-name,
 html[data-theme="night"] .discovery-empty-title,
 html[data-theme="night"] .analytics-title,
@@ -12642,26 +12706,46 @@ html[data-theme="night"] .kpi-delta.up,
 html[data-theme="night"] .analytics-metric-delta.up,
 html[data-theme="night"] .ai-suite-kicker,
 html[data-theme="night"] .project-wizard-eyebrow,
-html[data-theme="night"] .brand-preview-heading {
+html[data-theme="night"] .brand-preview-heading,
+html[data-theme="night"] .discovery-value,
+html[data-theme="night"] .discovery-switcher-folder-icon,
+html[data-theme="night"] .discovery-switcher-chevron.open,
+html[data-theme="night"] .discovery-meta-switch-hint,
+html[data-theme="night"] .text-neon {
   color: #4dffa0 !important;
+}
+
+html[data-theme="night"] .settings-check-icon {
+  stroke: #4dffa0;
+}
+
+html[data-theme="night"] .discovery-detail-bullet {
+  background: #4dffa0;
+}
+
+html[data-theme="night"] .discovery-payment-pill {
+  color: #d6ede2 !important;
 }
 
 html[data-theme="night"] .table-wrap thead,
 html[data-theme="night"] .project-table thead,
-html[data-theme="night"] .dash-table thead {
+html[data-theme="night"] .dash-table thead,
+html[data-theme="night"] .discovery-table thead {
   background: rgba(77, 255, 160, 0.06);
   border-bottom-color: rgba(77, 255, 160, 0.16);
 }
 
 html[data-theme="night"] .table-wrap th,
 html[data-theme="night"] .project-table th,
-html[data-theme="night"] .dash-table th {
-  color: #89aca0;
+html[data-theme="night"] .dash-table th,
+html[data-theme="night"] .discovery-table th {
+  color: #9bc0b0;
 }
 
 html[data-theme="night"] .table-wrap td,
 html[data-theme="night"] .project-table td,
-html[data-theme="night"] .dash-table td {
+html[data-theme="night"] .dash-table td,
+html[data-theme="night"] .discovery-table td {
   color: #e8f5ef;
   border-top-color: rgba(77, 255, 160, 0.10);
 }
@@ -12670,8 +12754,127 @@ html[data-theme="night"] .activity-item {
   border-top-color: rgba(77, 255, 160, 0.12);
 }
 
-html[data-theme="night"] .progress-track {
+html[data-theme="night"] .progress-track,
+html[data-theme="night"] .project-progress-track,
+html[data-theme="night"] .discovery-slider-track {
   background: rgba(77, 255, 160, 0.16);
+}
+
+html[data-theme="night"] .discovery-timeline-item,
+html[data-theme="night"] .discovery-activity-item {
+  border-bottom-color: rgba(77, 255, 160, 0.12);
+}
+
+html[data-theme="night"] .discovery-form-divider {
+  background: rgba(77, 255, 160, 0.14);
+}
+
+html[data-theme="night"] .discovery-agreement-history {
+  border-top-color: rgba(77, 255, 160, 0.14);
+}
+
+html[data-theme="night"] .discovery-payment-item,
+html[data-theme="night"] .discovery-agreement-summary-item,
+html[data-theme="night"] .discovery-detail-item,
+html[data-theme="night"] .discovery-concept-feedback,
+html[data-theme="night"] .discovery-moodboard-selected-file,
+html[data-theme="night"] .discovery-moodboard-empty,
+html[data-theme="night"] .discovery-moodboard-inline-edit {
+  background: rgba(255, 255, 255, 0.04);
+  border-color: rgba(77, 255, 160, 0.16);
+}
+
+html[data-theme="night"] .discovery-pill.locked,
+html[data-theme="night"] .discovery-access-pill.locked {
+  background: rgba(255, 255, 255, 0.08);
+  color: #9bc0b0;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+html[data-theme="night"] .discovery-pill.paid,
+html[data-theme="night"] .discovery-access-pill.free {
+  background: rgba(77, 255, 160, 0.14);
+  color: #4dffa0;
+  border: 1px solid rgba(77, 255, 160, 0.28);
+}
+
+html[data-theme="night"] .discovery-pill.pending,
+html[data-theme="night"] .discovery-pill.ready,
+html[data-theme="night"] .discovery-pill.requested {
+  background: rgba(240, 180, 41, 0.16);
+  color: #fbbf24;
+  border: 1px solid rgba(240, 180, 41, 0.34);
+}
+
+html[data-theme="night"] .discovery-project-switcher-btn {
+  background: rgba(255, 255, 255, 0.05);
+  border-color: rgba(77, 255, 160, 0.24);
+  color: #f0f7f4;
+}
+
+html[data-theme="night"] .discovery-project-switcher-btn:hover,
+html[data-theme="night"] .discovery-project-switcher-btn.open {
+  background: rgba(77, 255, 160, 0.10);
+  border-color: rgba(77, 255, 160, 0.44);
+}
+
+html[data-theme="night"] .discovery-brand-pill,
+html[data-theme="night"] .discovery-concept-actions a,
+html[data-theme="night"] .discovery-moodboard-selected-file button,
+html[data-theme="night"] .discovery-moodboard-link,
+html[data-theme="night"] .discovery-moodboard-edit-btn,
+html[data-theme="night"] .discovery-moodboard-edit-cancel-btn,
+html[data-theme="night"] .discovery-agreement-icon {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(77, 255, 160, 0.24);
+  color: #e8f5ef;
+}
+
+html[data-theme="night"] .discovery-brand-pill:hover:not(:disabled),
+html[data-theme="night"] .discovery-concept-actions a:hover,
+html[data-theme="night"] .discovery-moodboard-selected-file button:hover,
+html[data-theme="night"] .discovery-moodboard-link:hover,
+html[data-theme="night"] .discovery-moodboard-edit-btn:hover,
+html[data-theme="night"] .discovery-moodboard-edit-cancel-btn:hover:not(:disabled) {
+  background: rgba(77, 255, 160, 0.14);
+  border-color: rgba(77, 255, 160, 0.44);
+  color: #ffffff;
+}
+
+html[data-theme="night"] .discovery-share-all-btn {
+  background: rgba(255, 255, 255, 0.07) !important;
+  border-color: rgba(77, 255, 160, 0.28) !important;
+  color: #f0f7f4 !important;
+}
+
+html[data-theme="night"] .discovery-share-all-btn:hover:not(:disabled) {
+  background: #ffffff !important;
+  border-color: #ffffff !important;
+  color: #0d2f1d !important;
+}
+
+html[data-theme="night"] .discovery-request-btn,
+html[data-theme="night"] .discovery-addon-btn,
+html[data-theme="night"] .discovery-moodboard-edit-save-btn {
+  background: #ffffff;
+  border-color: #ffffff;
+  color: #0d2f1d;
+}
+
+html[data-theme="night"] .discovery-request-btn:hover:not(:disabled),
+html[data-theme="night"] .discovery-addon-btn:hover:not(:disabled),
+html[data-theme="night"] .discovery-moodboard-edit-save-btn:hover:not(:disabled) {
+  background: #e6f4ec;
+  border-color: #e6f4ec;
+  color: #071e13;
+}
+
+html[data-theme="night"] .discovery-text-action {
+  color: #cbe3d7;
+}
+
+html[data-theme="night"] .discovery-text-action:hover {
+  color: #ffffff;
 }
 
 html[data-theme="night"] .act-av.system {
