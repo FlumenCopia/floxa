@@ -44,17 +44,16 @@ html[data-theme="light"] .cp-screen {
 
 .client-portal-shell::before,
 .cp-screen::before {
-  background-image: url("/client-design/banner1.png") !important;
-  opacity: 0.95 !important;
-  filter: brightness(0.92) contrast(1.06) saturate(1.1) !important;
+  background-image: url("/client-design/banner3.png") !important;
+  opacity: 1 !important;
+  filter: brightness(1.0) contrast(1.06) saturate(1.08) !important;
 }
 
 .client-portal-shell::after,
 .cp-screen::after {
   background:
-    radial-gradient(circle at 50% 35%, rgba(77, 255, 160, 0.06), transparent 55%),
-    radial-gradient(circle at 50% 50%, rgba(0, 14, 8, 0.22), rgba(0, 7, 4, 0.65)),
-    linear-gradient(180deg, rgba(0, 10, 6, 0.16) 0%, rgba(0, 7, 4, 0.56) 100%) !important;
+    radial-gradient(circle at 50% 35%, rgba(77, 255, 160, 0.05), transparent 55%),
+    linear-gradient(180deg, rgba(0, 10, 6, 0.10) 0%, rgba(0, 7, 4, 0.24) 100%) !important;
 }
 
 .client-dashboard-project h1,
@@ -358,7 +357,7 @@ html[data-theme="light"] .cp-screen {
   gap: 14px;
   min-height: 54px;
   padding: 14px 38px;
-  border: 1px solid rgba(255, 255, 255, 0.28);
+  border: 1px solid rgba(77, 255, 160, 0.42);
   border-radius: 999px;
   color: #ffffff;
   background: linear-gradient(135deg, rgba(28, 56, 46, 0.9), rgba(12, 28, 22, 0.95));
@@ -736,8 +735,7 @@ html[data-theme="light"] .cp-screen {
 .client-discovery-screen,
 .client-dashboard-screen {
   min-height: 100dvh;
-  background: rgba(0, 7, 4, 0.22);
-  backdrop-filter: blur(3px);
+  background: rgba(0, 7, 4, 0.08);
 }
 
 .client-profile-screen {
@@ -753,7 +751,7 @@ html[data-theme="light"] .cp-screen {
   display: flex;
   flex-direction: column;
   overflow-y: auto;
-  background: rgba(3, 13, 9, 0.65);
+  background: rgba(2, 12, 8, 0.56);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
 }
@@ -763,10 +761,10 @@ html[data-theme="light"] .cp-screen {
   height: 100%;
   max-height: 100dvh;
   padding: clamp(32px, 5vw, 64px) clamp(28px, 5vw, 68px);
-  background: rgba(3, 13, 9, 0.65);
+  background: rgba(2, 12, 8, 0.56);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
-  border-right: 1px solid rgba(137, 172, 160, 0.08);
+  border-right: 1px solid rgba(77, 255, 160, 0.16);
 }
 
 .client-small-logo {
@@ -799,8 +797,8 @@ html[data-theme="light"] .cp-screen {
 .client-profile-form-panel p,
 .client-discovery-content>p {
   margin: 0 0 28px;
-  color: rgba(137, 172, 160, 0.56);
-  font-size: 13px;
+  color: #b4d4c5;
+  font-size: 13.5px;
 }
 
 .client-line-field {
@@ -808,7 +806,12 @@ html[data-theme="light"] .cp-screen {
   align-items: center;
   gap: 12px;
   padding: 14px 0;
-  border-bottom: 1px solid rgba(137, 172, 160, 0.18);
+  border-bottom: 1px solid rgba(77, 255, 160, 0.24);
+  transition: border-color 0.2s ease;
+}
+
+.client-line-field:focus-within {
+  border-bottom-color: #4dffa0;
 }
 
 .client-line-field input,
@@ -817,9 +820,15 @@ html[data-theme="light"] .cp-screen {
   min-width: 0;
   border: 0;
   outline: 0;
-  color: var(--floxa-text);
+  color: #f4faf7;
   background: transparent;
   font-size: 15px;
+}
+
+.client-line-field select {
+  appearance: none;
+  -webkit-appearance: none;
+  cursor: pointer;
 }
 
 .client-line-field select option {
@@ -828,11 +837,12 @@ html[data-theme="light"] .cp-screen {
 }
 
 .client-line-field input::placeholder {
-  color: rgba(137, 172, 160, 0.4);
+  color: rgba(203, 227, 215, 0.68);
 }
 
 .client-line-field span {
-  color: rgba(137, 172, 160, 0.35);
+  color: #89aca0;
+  font-size: 13px;
 }
 
 .client-field-grid {
@@ -844,11 +854,11 @@ html[data-theme="light"] .cp-screen {
 .client-form-error {
   margin-top: 16px;
   padding: 10px 14px;
-  border: 1px solid rgba(255, 107, 107, 0.2);
+  border: 1px solid rgba(248, 113, 113, 0.42);
   border-radius: 8px;
-  color: #ff8080;
-  background: rgba(255, 107, 107, 0.08);
-  font-size: 12px;
+  color: #fca5a5;
+  background: rgba(239, 68, 68, 0.14);
+  font-size: 13px;
 }
 
 .client-form-actions,
@@ -1262,8 +1272,8 @@ html[data-theme="light"] .cp-screen {
   flex: 1;
   text-align: right;
   font-size: clamp(16px, 1.3vw, 19px);
-  font-weight: 400;
-  color: rgba(137, 172, 160, 0.45);
+  font-weight: 500;
+  color: rgba(214, 237, 226, 0.72);
   line-height: 1.25;
   transition: all 0.22s cubic-bezier(0.16, 1, 0.3, 1);
 }
@@ -1272,7 +1282,7 @@ html[data-theme="light"] .cp-screen {
   width: 2px;
   height: 22px;
   border-radius: 1px;
-  background: rgba(137, 172, 160, 0.32);
+  background: rgba(77, 255, 160, 0.34);
   flex-shrink: 0;
   transition: all 0.22s cubic-bezier(0.16, 1, 0.3, 1);
 }
@@ -6874,10 +6884,26 @@ html[data-theme="light"] .client-dashboard-topbar {
   border-bottom-color: rgba(8, 36, 23, 0.10);
 }
 
+html[data-theme="light"] .client-profile-screen,
+html[data-theme="light"] .client-discovery-screen,
+html[data-theme="light"] .client-dashboard-screen {
+  background: rgba(255, 255, 255, 0.14);
+}
+
+html[data-theme="light"] .client-profile-form-panel,
+html[data-theme="light"] .client-discovery-content,
 html[data-theme="light"] .client-dashboard-content-section {
   background: rgba(255, 255, 255, 0.72);
   border-right-color: rgba(8, 36, 23, 0.10);
   scrollbar-color: rgba(8, 36, 23, 0.22) transparent;
+}
+
+html[data-theme="light"] .client-line-field {
+  border-bottom-color: rgba(8, 36, 23, 0.18);
+}
+
+html[data-theme="light"] .client-line-field span {
+  color: rgba(8, 36, 23, 0.48);
 }
 
 html[data-theme="light"] .client-dashboard-header p,
@@ -7092,8 +7118,6 @@ html[data-theme="light"] .client-workspace-stage-rail {
   border-color: rgba(8, 36, 23, 0.12);
 }
 
-html[data-theme="light"] .client-line-field input,
-html[data-theme="light"] .client-line-field select,
 html[data-theme="light"] .floxa-input,
 html[data-theme="light"] .client-concept-feedback-box textarea,
 html[data-theme="light"] .client-discovery-screen input,
@@ -7102,6 +7126,12 @@ html[data-theme="light"] .client-discovery-screen select {
   background: rgba(255, 255, 255, 0.94);
   color: #082417;
   border-color: rgba(8, 36, 23, 0.18);
+}
+
+html[data-theme="light"] .client-line-field input,
+html[data-theme="light"] .client-line-field select {
+  background: transparent;
+  color: #082417;
 }
 
 html[data-theme="light"] .client-line-field input::placeholder,
