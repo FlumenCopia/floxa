@@ -12704,6 +12704,20 @@ html[data-theme="night"] .project-filter-option.active:hover {
   font-weight: 700;
 }
 
+html[data-theme="night"] .project-wizard-shell {
+  background: var(--card-glass);
+  backdrop-filter: blur(22px) saturate(145%);
+  -webkit-backdrop-filter: blur(22px) saturate(145%);
+  border-color: var(--border);
+  box-shadow: var(--shadow-card);
+  color: #e8f5ef;
+}
+
+html[data-theme="night"] .shell .project-wizard-card {
+  background: rgba(4, 17, 11, 0.72) !important;
+  border-color: rgba(77, 255, 160, 0.20) !important;
+}
+
 html[data-theme="night"] .project-step-chip {
   background: rgba(255, 255, 255, 0.05);
   border-color: rgba(77, 255, 160, 0.25);
@@ -12716,8 +12730,52 @@ html[data-theme="night"] .project-step-chip.active {
   color: #0d2f1d;
 }
 
+html[data-theme="night"] .project-step-chip.done {
+  background: rgba(77, 255, 160, 0.14);
+  border-color: #4dffa0;
+  color: #4dffa0;
+}
+
+html[data-theme="night"] .project-step-chip.done.active {
+  background: #ffffff;
+  border-color: #ffffff;
+  color: #0d2f1d;
+}
+
+html[data-theme="night"] .project-step-label {
+  color: #89aca0;
+}
+
+html[data-theme="night"] .project-step-label.active {
+  color: #f0f7f4;
+}
+
+html[data-theme="night"] .project-step-line {
+  background: rgba(77, 255, 160, 0.22);
+}
+
+html[data-theme="night"] .project-review-row {
+  border-bottom-color: rgba(77, 255, 160, 0.12);
+}
+
+html[data-theme="night"] .project-text-btn {
+  color: #cbe3d7;
+}
+
+html[data-theme="night"] .project-text-btn:hover {
+  color: #ffffff;
+}
+
+html[data-theme="night"] .project-wizard-close {
+  color: #9bc0b0;
+}
+
+html[data-theme="night"] .project-wizard-close:hover {
+  color: #ffffff;
+}
+
 html[data-theme="night"] .project-review-card,
-html[data-theme="night"] .project-payment-segment,
+html[data-theme="night"] .project-payment-bar,
 html[data-theme="night"] .discovery-locked-step,
 html[data-theme="night"] .brand-preview {
   background: rgba(8, 28, 19, 0.85);
