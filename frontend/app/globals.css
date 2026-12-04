@@ -2357,10 +2357,16 @@ textarea {
   cursor: pointer;
 }
 
-.project-filter-option:hover,
-.project-filter-option.active {
-  background: rgba(5, 150, 105, 0.10);
-  color: #064e3b;
+.project-filter-option:hover {
+  background: rgba(13, 47, 29, 0.08);
+  color: #082417;
+}
+
+.project-filter-option.active,
+.project-filter-option.active:hover {
+  background: #0d2f1d;
+  color: #ffffff;
+  font-weight: 600;
 }
 
 .project-new-btn {
@@ -12675,7 +12681,9 @@ html[data-theme="night"] .act-av.system {
 }
 
 html[data-theme="night"] .project-filter-menu {
-  background: rgba(6, 22, 15, 0.96);
+  background: #061810;
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
   border-color: rgba(77, 255, 160, 0.28);
   box-shadow: 0 18px 40px rgba(0, 0, 0, 0.65);
 }
@@ -12684,10 +12692,16 @@ html[data-theme="night"] .project-filter-option {
   color: #d6ede2;
 }
 
-html[data-theme="night"] .project-filter-option:hover,
-html[data-theme="night"] .project-filter-option.active {
-  background: rgba(77, 255, 160, 0.14);
-  color: #4dffa0;
+html[data-theme="night"] .project-filter-option:hover {
+  background: rgba(77, 255, 160, 0.12);
+  color: #ffffff;
+}
+
+html[data-theme="night"] .project-filter-option.active,
+html[data-theme="night"] .project-filter-option.active:hover {
+  background: #ffffff;
+  color: #0d2f1d;
+  font-weight: 700;
 }
 
 html[data-theme="night"] .project-step-chip {
