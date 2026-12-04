@@ -7158,7 +7158,8 @@ textarea {
 
 
 .cp-entry-card {
-  padding: 40px;
+  width: min(calc(100% - 40px), 760px);
+  padding: 58px 56px 50px;
   text-align: center;
 }
 
@@ -7195,7 +7196,12 @@ textarea {
 }
 
 .cp-entry-card p {
-  max-width: 520px;
+  max-width: 600px;
+  font-size: 17px;
+}
+
+.cp-entry-card h1 {
+  font-size: 32px;
 }
 
 .cp-field {
@@ -7210,7 +7216,8 @@ textarea {
 }
 
 .cp-entry-card .cp-field {
-  margin-top: 28px;
+  margin-top: 32px;
+  font-size: 14px;
 }
 
 .cp-field input,
@@ -7231,8 +7238,11 @@ textarea {
 }
 
 .cp-entry-card .cp-field input {
+  height: 52px;
+  padding: 0 18px;
   background: #eaf4ff;
   color: #031008;
+  font-size: 16px;
 }
 
 .cp-field textarea {
@@ -7283,11 +7293,17 @@ textarea {
   margin-top: 16px;
 }
 
+.cp-entry-card .cp-enter {
+  min-height: 52px;
+  margin-top: 20px;
+  font-size: 16px;
+}
+
 .cp-entry-card small {
   display: block;
-  margin-top: 16px;
+  margin-top: 20px;
   color: #58806d;
-  font-size: 12px;
+  font-size: 13px;
 }
 
 .cp-card {
