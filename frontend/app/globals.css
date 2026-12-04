@@ -52,13 +52,13 @@ html[data-theme="night"] {
   --bg: #020806;
   --text-strong: #f4f8f2;
   --text-muted: #9bc0b0;
-  --surface: rgba(6, 22, 15, 0.82);
-  --surface-2: rgba(8, 28, 19, 0.88);
+  --surface: rgba(6, 22, 15, 0.72);
+  --surface-2: rgba(8, 28, 19, 0.78);
   --surface-subtle: rgba(255, 255, 255, 0.05);
   --surface-hover: rgba(77, 255, 160, 0.10);
-  --card: rgba(6, 22, 15, 0.82);
-  --card2: rgba(8, 28, 19, 0.88);
-  --card-glass: linear-gradient(145deg, rgba(10, 32, 22, 0.84) 0%, rgba(6, 22, 15, 0.92) 55%, rgba(3, 14, 9, 0.95) 100%);
+  --card: rgba(6, 22, 15, 0.72);
+  --card2: rgba(8, 28, 19, 0.78);
+  --card-glass: linear-gradient(145deg, rgba(10, 32, 22, 0.68) 0%, rgba(6, 22, 15, 0.76) 55%, rgba(3, 14, 9, 0.82) 100%);
   --border: rgba(77, 255, 160, 0.20);
   --border2: rgba(77, 255, 160, 0.30);
   --accent-border: rgba(77, 255, 160, 0.34);
@@ -12261,22 +12261,22 @@ html[data-theme="night"] .shell {
 
 html[data-theme="night"] .floxa-ambient-bg::before,
 html[data-theme="night"] .shell::before {
-  background: url("/client-design/banner1.png") center / cover no-repeat;
+  background: url("/client-design/banner2.png") center / cover no-repeat;
   background-attachment: fixed;
-  filter: brightness(0.76) contrast(1.06) saturate(1.1);
+  filter: brightness(0.96) contrast(1.06) saturate(1.1);
 }
 
 html[data-theme="night"] .floxa-ambient-bg::after,
 html[data-theme="night"] .shell::after {
   background:
-    radial-gradient(circle at 30% 20%, rgba(77, 255, 160, 0.08), transparent 55%),
-    linear-gradient(180deg, rgba(2, 10, 7, 0.56) 0%, rgba(1, 7, 4, 0.78) 100%);
+    radial-gradient(circle at 30% 20%, rgba(77, 255, 160, 0.06), transparent 55%),
+    linear-gradient(180deg, rgba(2, 10, 7, 0.18) 0%, rgba(1, 7, 4, 0.34) 100%);
 }
 
 html[data-theme="night"] .sidebar {
   background:
-    linear-gradient(180deg, rgba(4, 18, 12, 0.86) 0%, rgba(2, 10, 7, 0.92) 55%, rgba(2, 8, 6, 0.96) 100%),
-    url("/client-design/banner1.png") center / cover no-repeat,
+    linear-gradient(180deg, rgba(4, 18, 12, 0.42) 0%, rgba(2, 10, 7, 0.34) 55%, rgba(2, 8, 6, 0.48) 100%),
+    url("/client-design/banner2.png") center / cover no-repeat,
     #020806;
   border-right: 1px solid rgba(77, 255, 160, 0.16);
   scrollbar-color: rgba(77, 255, 160, 0.28) transparent;
@@ -12286,8 +12286,8 @@ html[data-theme="night"] .sidebar {
 @media (max-width: 1000px) {
   html[data-theme="night"] .sidebar {
     background:
-      linear-gradient(180deg, rgba(4, 18, 12, 0.92) 0%, rgba(2, 10, 7, 0.96) 100%),
-      url("/client-design/banner1.png") center / cover no-repeat,
+      linear-gradient(180deg, rgba(4, 18, 12, 0.56) 0%, rgba(2, 8, 6, 0.64) 100%),
+      url("/client-design/banner2.png") center / cover no-repeat,
       #020806;
     box-shadow: 8px 0 36px rgba(0, 0, 0, 0.7);
   }
@@ -12362,15 +12362,17 @@ html[data-theme="night"] .user-chip:hover {
 
 html[data-theme="night"] .main {
   background:
-    radial-gradient(circle at 18% 12%, rgba(77, 255, 160, 0.08), transparent 45%),
-    radial-gradient(circle at 82% 85%, rgba(16, 185, 129, 0.06), transparent 50%),
-    linear-gradient(180deg, rgba(3, 14, 9, 0.92) 0%, rgba(2, 8, 6, 0.97) 100%),
-    url("/client-design/2.png") center / cover no-repeat;
+    radial-gradient(circle at 18% 12%, rgba(77, 255, 160, 0.05), transparent 45%),
+    linear-gradient(180deg, rgba(2, 10, 7, 0.12) 0%, rgba(1, 7, 4, 0.22) 100%),
+    url("/client-design/banner3.png") center / cover no-repeat,
+    #020806;
   color: #e8f5ef;
 }
 
 html[data-theme="night"] .topbar {
-  background: linear-gradient(180deg, rgba(4, 18, 12, 0.92) 0%, rgba(2, 11, 7, 0.94) 100%);
+  background: linear-gradient(180deg, rgba(4, 18, 12, 0.78) 0%, rgba(2, 11, 7, 0.84) 100%);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
   border-bottom: 1px solid rgba(77, 255, 160, 0.14);
   box-shadow: 0 6px 24px rgba(0, 0, 0, 0.42);
 }
@@ -12538,6 +12540,9 @@ html[data-theme="night"] .divider {
 /* Night View: Dashboard, Projects, Discovery, Analytics, AI Suite, Settings */
 html[data-theme="night"] .kpi-label,
 html[data-theme="night"] .kpi-delta,
+html[data-theme="night"] .dash-client-sector,
+html[data-theme="night"] .activity-date,
+html[data-theme="night"] .act-time,
 html[data-theme="night"] .project-client-email,
 html[data-theme="night"] .project-pagination-summary,
 html[data-theme="night"] .project-pagination-page,
@@ -12568,6 +12573,9 @@ html[data-theme="night"] .form-hint {
 html[data-theme="night"] .kpi-value,
 html[data-theme="night"] .kpi-icon,
 html[data-theme="night"] .dashboard-card-title,
+html[data-theme="night"] .dash-client-name,
+html[data-theme="night"] .progress-value,
+html[data-theme="night"] .act-action,
 html[data-theme="night"] .project-page-title,
 html[data-theme="night"] .project-wizard-title,
 html[data-theme="night"] .project-client-name,
@@ -12628,6 +12636,20 @@ html[data-theme="night"] .project-table td,
 html[data-theme="night"] .dash-table td {
   color: #e8f5ef;
   border-top-color: rgba(77, 255, 160, 0.10);
+}
+
+html[data-theme="night"] .activity-item {
+  border-top-color: rgba(77, 255, 160, 0.12);
+}
+
+html[data-theme="night"] .progress-track {
+  background: rgba(77, 255, 160, 0.16);
+}
+
+html[data-theme="night"] .act-av.system {
+  background: rgba(77, 255, 160, 0.16);
+  color: #e8f5ef;
+  border: 1px solid rgba(77, 255, 160, 0.30);
 }
 
 html[data-theme="night"] .project-filter-menu {
