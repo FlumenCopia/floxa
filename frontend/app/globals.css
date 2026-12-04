@@ -12494,7 +12494,10 @@ html[data-theme="night"] .shell .form-input,
 html[data-theme="night"] .shell select,
 html[data-theme="night"] .shell textarea,
 html[data-theme="night"] .analytics-range-picker select,
-html[data-theme="night"] .ai-suite-project-picker select {
+html[data-theme="night"] .ai-suite-project-picker select,
+html[data-theme="night"] .discovery-concept-edit input,
+html[data-theme="night"] .discovery-concept-edit textarea,
+html[data-theme="night"] .settings-color-input {
   background: rgba(4, 18, 12, 0.86);
   color: #f0f7f4;
   border-color: rgba(77, 255, 160, 0.24);
@@ -12553,6 +12556,7 @@ html[data-theme="night"] .project-wizard-note,
 html[data-theme="night"] .discovery-summary-meta,
 html[data-theme="night"] .discovery-timeline-date,
 html[data-theme="night"] .discovery-moodboard-empty span,
+html[data-theme="night"] .discovery-empty-desc,
 html[data-theme="night"] .discovery-empty,
 html[data-theme="night"] .discovery-locked-step-status,
 html[data-theme="night"] .analytics-subtitle,
@@ -12589,6 +12593,7 @@ html[data-theme="night"] .discovery-timeline-text,
 html[data-theme="night"] .discovery-moodboard-body h3,
 html[data-theme="night"] .discovery-concept-body h3,
 html[data-theme="night"] .discovery-locked-step-name,
+html[data-theme="night"] .discovery-empty-title,
 html[data-theme="night"] .analytics-title,
 html[data-theme="night"] .analytics-card-head h2,
 html[data-theme="night"] .analytics-metric-value,
@@ -12689,6 +12694,16 @@ html[data-theme="night"] .brand-preview {
   border-color: rgba(77, 255, 160, 0.18);
 }
 
+html[data-theme="night"] .discovery-tabs,
+html[data-theme="night"] .discovery-upload-locked-card,
+html[data-theme="night"] .discovery-empty-page-state {
+  background: var(--card-glass);
+  backdrop-filter: blur(20px) saturate(140%);
+  -webkit-backdrop-filter: blur(20px) saturate(140%);
+  border-color: var(--border);
+  box-shadow: var(--shadow-card);
+}
+
 html[data-theme="night"] .discovery-tab {
   color: #89aca0;
   background: rgba(255, 255, 255, 0.04);
@@ -12721,12 +12736,21 @@ html[data-theme="night"] .project-pagination-btn:hover:not(:disabled) {
   color: #0d2f1d;
 }
 
+html[data-theme="night"] .settings-nav {
+  background: var(--card-glass);
+  backdrop-filter: blur(20px) saturate(140%);
+  -webkit-backdrop-filter: blur(20px) saturate(140%);
+  border-color: var(--border);
+  box-shadow: var(--shadow-card);
+}
+
 html[data-theme="night"] .settings-nav-item {
-  color: #9bc0b0;
+  color: #cbe3d7;
 }
 
 html[data-theme="night"] .settings-nav-item:hover {
-  background: rgba(77, 255, 160, 0.08);
+  background: rgba(77, 255, 160, 0.10);
+  border-color: rgba(77, 255, 160, 0.22);
   color: #ffffff;
 }
 
@@ -12734,6 +12758,7 @@ html[data-theme="night"] .settings-nav-item.active {
   background: #ffffff;
   border-color: #ffffff;
   color: #0d2f1d;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.32);
 }
 
 html[data-theme="night"] .airbrush-stat-badge:hover,
