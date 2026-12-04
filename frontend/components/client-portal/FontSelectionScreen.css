@@ -762,8 +762,8 @@ body:has(.gf-white-screen) .floxa-client-chat-trigger-btn:hover {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  background: #4dffa0;
-  color: #020e09;
+  background: #ffffff;
+  color: #0d2f1d;
   border: none;
   font-size: 13px;
   font-weight: 700;
@@ -771,12 +771,12 @@ body:has(.gf-white-screen) .floxa-client-chat-trigger-btn:hover {
   border-radius: 8px;
   cursor: pointer;
   transition: all 0.15s ease;
-  box-shadow: 0 0 20px rgba(77, 255, 160, 0.35);
+  box-shadow: 0 4px 16px rgba(255, 255, 255, 0.18);
 }
 
 .gf-btn-primary:hover:not(:disabled) {
-  background: #6effb2;
-  box-shadow: 0 0 28px rgba(77, 255, 160, 0.55);
+  background: #e6f4ec;
+  box-shadow: 0 6px 22px rgba(255, 255, 255, 0.28);
 }
 
 .gf-btn-primary:disabled {

@@ -63,9 +63,9 @@ html[data-theme="night"] {
   --border2: rgba(77, 255, 160, 0.30);
   --accent-border: rgba(77, 255, 160, 0.34);
   --neon: #4dffa0;
-  --accent: #4dffa0;
-  --accent-hover: #6effb2;
-  --accent-fg: #02120a;
+  --accent: #ffffff;
+  --accent-hover: #e6f4ec;
+  --accent-fg: #0d2f1d;
   --accent-text: #4dffa0;
   --accent-soft: rgba(77, 255, 160, 0.12);
   --accent-pill-bg: rgba(77, 255, 160, 0.15);
@@ -12462,15 +12462,16 @@ html[data-theme="night"] .mobile-tab-item.active {
 
 /* Night View: Buttons, Inputs, Tables, Cards, Headings */
 html[data-theme="night"] .shell .btn-primary {
-  background: #4dffa0;
-  color: #02120a;
-  border-color: #4dffa0;
-  box-shadow: 0 4px 14px rgba(77, 255, 160, 0.25);
+  background: #ffffff;
+  color: #0d2f1d;
+  border-color: #ffffff;
+  box-shadow: 0 4px 16px rgba(255, 255, 255, 0.16);
 }
 
 html[data-theme="night"] .shell .btn-primary:hover:not(:disabled) {
-  background: #6effb2;
-  border-color: #6effb2;
+  background: #e6f4ec;
+  border-color: #e6f4ec;
+  color: #071e13;
 }
 
 html[data-theme="night"] .shell .btn-secondary {
@@ -12675,9 +12676,9 @@ html[data-theme="night"] .project-step-chip {
 }
 
 html[data-theme="night"] .project-step-chip.active {
-  background: #4dffa0;
-  border-color: #4dffa0;
-  color: #02120a;
+  background: #ffffff;
+  border-color: #ffffff;
+  color: #0d2f1d;
 }
 
 html[data-theme="night"] .project-review-card,
@@ -12700,9 +12701,9 @@ html[data-theme="night"] .discovery-tab:hover {
 }
 
 html[data-theme="night"] .discovery-tab.active {
-  background: #4dffa0;
-  color: #02120a;
-  border-color: #4dffa0;
+  background: #ffffff;
+  color: #0d2f1d;
+  border-color: #ffffff;
 }
 
 html[data-theme="night"] .discovery-portal-btn,
@@ -12715,9 +12716,9 @@ html[data-theme="night"] .project-pagination-btn {
 
 html[data-theme="night"] .discovery-locked-step-btn:hover,
 html[data-theme="night"] .project-pagination-btn:hover:not(:disabled) {
-  background: #4dffa0;
-  border-color: #4dffa0;
-  color: #02120a;
+  background: #ffffff;
+  border-color: #ffffff;
+  color: #0d2f1d;
 }
 
 html[data-theme="night"] .settings-nav-item {
@@ -12730,9 +12731,9 @@ html[data-theme="night"] .settings-nav-item:hover {
 }
 
 html[data-theme="night"] .settings-nav-item.active {
-  background: #4dffa0;
-  border-color: #4dffa0;
-  color: #02120a;
+  background: #ffffff;
+  border-color: #ffffff;
+  color: #0d2f1d;
 }
 
 html[data-theme="night"] .airbrush-stat-badge:hover,
@@ -12897,14 +12898,14 @@ html[data-theme="night"] .brand-dna-concept-hook {
 }
 
 html[data-theme="night"] .brand-dna-pdf-action-btn {
-  background: #4dffa0;
-  border-color: #4dffa0;
-  color: #02120a;
-  box-shadow: 0 4px 14px rgba(77, 255, 160, 0.28);
+  background: #ffffff;
+  border-color: #ffffff;
+  color: #0d2f1d;
+  box-shadow: 0 4px 16px rgba(255, 255, 255, 0.16);
 }
 
 html[data-theme="night"] .brand-dna-pdf-action-btn:hover:not(:disabled) {
-  background: #6effb2;
-  border-color: #6effb2;
-  color: #02120a;
+  background: #e6f4ec;
+  border-color: #e6f4ec;
+  color: #071e13;
 }
