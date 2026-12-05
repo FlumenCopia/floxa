@@ -1343,7 +1343,7 @@ html[data-theme="light"] .cp-screen {
   font-size: 12px;
 }
 
-.client-discovery-topbar span {
+.client-discovery-topbar > div:last-child > div > span {
   color: #ffffff;
   font-weight: 700;
 }
@@ -7054,6 +7054,7 @@ html[data-theme="light"] .client-notification-item.unread .client-notification-d
 
 html[data-theme="light"] .client-dashboard-hero,
 html[data-theme="light"] .client-review-section,
+html[data-theme="light"] .client-panel-stack > article:not(.client-agreement-verified-card),
 html[data-theme="light"] .client-payment-card,
 html[data-theme="light"] .client-delivery-file-row,
 html[data-theme="light"] .client-font-specimen-box,
@@ -7250,8 +7251,201 @@ html[data-theme="light"] .client-offcanvas-toggle-btn:hover svg {
 
 html[data-theme="light"] .client-help-trigger-btn {
   background: rgba(8, 36, 23, 0.06);
-  border-color: rgba(8, 36, 23, 0.18);
+  border-color: rgba(8, 36, 23, 0.20);
   color: #082417;
+}
+
+html[data-theme="light"] .client-help-trigger-btn .client-help-text,
+html[data-theme="light"] .client-help-trigger-btn svg {
+  color: #082417;
+  stroke: #082417;
+}
+
+html[data-theme="light"] .client-help-trigger-btn:hover {
+  background: rgba(8, 36, 23, 0.12);
+  border-color: rgba(8, 36, 23, 0.34);
+  color: #04130c;
+}
+
+html[data-theme="light"] .client-help-trigger-btn.active-help {
+  background: rgba(5, 150, 105, 0.12);
+  border-color: #059669;
+  color: #065f46;
+}
+
+html[data-theme="light"] .client-help-trigger-btn.active-help .client-help-text,
+html[data-theme="light"] .client-help-trigger-btn.active-help svg {
+  color: #065f46;
+  stroke: #065f46;
+}
+
+html[data-theme="light"] .client-guide-btn span {
+  color: #065f46;
+}
+
+html[data-theme="light"] .client-discovery-topbar > div:last-child {
+  color: #466556;
+}
+
+html[data-theme="light"] .client-discovery-topbar > div:last-child > div > span {
+  color: #071e13;
+}
+
+html[data-theme="light"] .client-discovery-dots span {
+  color: #082417;
+}
+
+html[data-theme="light"] .client-discovery-dots i {
+  background: rgba(8, 36, 23, 0.18);
+}
+
+html[data-theme="light"] .client-discovery-dots i.active {
+  background: #0d2f1d;
+}
+
+html[data-theme="light"] .client-discovery-dots i.complete {
+  background: #059669;
+}
+
+html[data-theme="light"] .client-discovery-preview {
+  background: rgba(255, 255, 255, 0.60);
+  backdrop-filter: blur(18px) saturate(140%);
+  -webkit-backdrop-filter: blur(18px) saturate(140%);
+  border-left: 1px solid rgba(8, 36, 23, 0.10);
+}
+
+html[data-theme="light"] .client-mini-orb > div {
+  color: #071e13;
+  text-shadow: none;
+}
+
+html[data-theme="light"] .client-mini-orb svg circle:first-of-type {
+  fill: rgba(255, 255, 255, 0.92);
+  stroke: rgba(13, 47, 29, 0.18);
+}
+
+html[data-theme="light"] .client-mini-orb svg rect {
+  fill: rgba(13, 47, 29, 0.14);
+}
+
+html[data-theme="light"] .client-mini-orb svg circle:last-of-type {
+  stroke: #0d2f1d;
+}
+
+html[data-theme="light"] .client-preview-line {
+  border-bottom-color: rgba(8, 36, 23, 0.12);
+}
+
+html[data-theme="light"] .client-preview-line span {
+  color: #466556;
+}
+
+html[data-theme="light"] .client-preview-line strong {
+  color: #082417;
+}
+
+html[data-theme="light"] .client-section-label,
+html[data-theme="light"] .client-textarea-field span,
+html[data-theme="light"] .client-helper-text,
+html[data-theme="light"] .client-font-cat-badge {
+  color: #466556;
+}
+
+html[data-theme="light"] .client-competitor-card,
+html[data-theme="light"] .client-discovery-detail-item,
+html[data-theme="light"] .client-review-section article {
+  background: rgba(255, 255, 255, 0.88);
+  border-color: rgba(8, 36, 23, 0.14);
+}
+
+html[data-theme="light"] .client-competitor-card input,
+html[data-theme="light"] .client-discovery-detail-item strong,
+html[data-theme="light"] .client-discovery-report-header h3 {
+  color: #082417;
+}
+
+html[data-theme="light"] .client-competitor-card > input:last-child {
+  border-top-color: rgba(8, 36, 23, 0.10);
+  color: #466556;
+}
+
+html[data-theme="light"] .client-competitor-card button {
+  border-color: rgba(8, 36, 23, 0.20);
+  color: #365748;
+  background: rgba(8, 36, 23, 0.04);
+}
+
+html[data-theme="light"] .client-competitor-card button.like {
+  border-color: #059669;
+  color: #065f46;
+  background: rgba(5, 150, 105, 0.12);
+}
+
+html[data-theme="light"] .client-competitor-card button.dislike {
+  border-color: rgba(220, 38, 38, 0.35);
+  color: #b91c1c;
+  background: rgba(220, 38, 38, 0.09);
+}
+
+html[data-theme="light"] .client-font-cat-pill {
+  background: rgba(255, 255, 255, 0.88);
+  border-color: rgba(8, 36, 23, 0.16);
+  color: #365748;
+}
+
+html[data-theme="light"] .client-font-cat-pill:hover {
+  background: rgba(8, 36, 23, 0.07);
+  border-color: rgba(8, 36, 23, 0.32);
+  color: #082417;
+}
+
+html[data-theme="light"] .client-font-cat-pill.active {
+  background: #0d2f1d;
+  border-color: #0d2f1d;
+  color: #ffffff;
+}
+
+html[data-theme="light"] .client-font-search-icon {
+  color: #6b887a;
+}
+
+html[data-theme="light"] .client-font-search-input {
+  background: rgba(255, 255, 255, 0.94) !important;
+  border-color: rgba(8, 36, 23, 0.18) !important;
+  color: #082417 !important;
+}
+
+html[data-theme="light"] .client-font-search-input:focus {
+  border-color: #0d2f1d !important;
+  box-shadow: 0 0 0 3px rgba(13, 47, 29, 0.12) !important;
+}
+
+html[data-theme="light"] .client-discovery-content.client-review-content {
+  background: rgba(255, 255, 255, 0.80);
+  border-color: rgba(8, 36, 23, 0.14);
+  box-shadow: 0 24px 60px rgba(8, 36, 23, 0.12);
+}
+
+html[data-theme="light"] .client-review-actionbar {
+  background: rgba(255, 255, 255, 0.96);
+  border-color: rgba(8, 36, 23, 0.16);
+  box-shadow: 0 14px 36px rgba(8, 36, 23, 0.12);
+}
+
+html[data-theme="light"] .client-review-confirm {
+  color: #082417;
+}
+
+html[data-theme="light"] .client-discovery-detail-item p {
+  color: #365748;
+}
+
+html[data-theme="light"] .client-profile-form-panel::-webkit-scrollbar-thumb,
+html[data-theme="light"] .client-discovery-content::-webkit-scrollbar-thumb,
+html[data-theme="light"] .client-notification-list::-webkit-scrollbar-thumb,
+html[data-theme="light"] .client-dashboard-content-section::-webkit-scrollbar-thumb,
+html[data-theme="light"] .client-font-grid::-webkit-scrollbar-thumb {
+  background: rgba(8, 36, 23, 0.20);
 }
 
 html[data-theme="light"] .client-signout-overlay {
