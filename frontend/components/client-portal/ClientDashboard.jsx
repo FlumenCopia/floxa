@@ -2288,8 +2288,8 @@ export function ClientDashboard({ project, onNext, onSignOut, onProjectRefresh }
                   <div className="client-delivery-settlement-list">
                     {payments.map((p) => (
                       <div key={p.id} className="client-delivery-settlement-item">
-                        <span style={{ color: "#94a3b8", textTransform: "capitalize" }}>{p.type || "Milestone"}: </span>
-                        <strong style={{ color: "#f8fafc" }}>Rs {Number(p.amount || 0).toLocaleString()} </strong>
+                        <span style={{ color: "var(--floxa-muted, #94a3b8)", textTransform: "capitalize" }}>{p.type || "Milestone"}: </span>
+                        <strong style={{ color: "var(--floxa-text, #f8fafc)" }}>Rs {Number(p.amount || 0).toLocaleString()} </strong>
                         <span style={{ color: p.status === "paid" ? "#4ade80" : "#fbbf24", marginLeft: "4px" }}>
                           ({p.status === "paid" ? "Paid" : "Pending"})
                         </span>

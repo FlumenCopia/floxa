@@ -7071,6 +7071,10 @@ html[data-theme="light"] .client-panel-stack article {
   box-shadow: 0 10px 26px rgba(8, 36, 23, 0.08);
 }
 
+html[data-theme="light"] .client-deadline-badge-title {
+  color: #082417;
+}
+
 html[data-theme="light"] .client-dashboard-orb {
   background:
     conic-gradient(#0d2f1d var(--client-progress), rgba(8, 36, 23, 0.10) 0),
