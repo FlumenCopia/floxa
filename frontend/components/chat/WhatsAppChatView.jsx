@@ -1042,8 +1042,6 @@ export default function WhatsAppChatView({ initialProjectId = null }) {
                           height: 9,
                           borderRadius: "50%",
                           background: "#25d366",
-                          border: "2px solid #111b21",
-                          boxShadow: "0 0 4px #25d366",
                         }}
                         title="Online"
                       />
@@ -1121,8 +1119,6 @@ export default function WhatsAppChatView({ initialProjectId = null }) {
                           height: 10,
                           borderRadius: "50%",
                           background: "#25d366",
-                          border: "2px solid #202c33",
-                          boxShadow: "0 0 6px #25d366",
                         }}
                         title="Online"
                       />
@@ -1134,7 +1130,6 @@ export default function WhatsAppChatView({ initialProjectId = null }) {
                     </div>
                     <div className="wa-chat-header-subtitle">
                       <span>{selectedConversation.projectTitle}</span>
-                      <span>•</span>
                       {clientIsTyping ? (
                         <span style={{ color: "#25d366", fontStyle: "italic", fontWeight: 500 }}>
                           typing...
@@ -1148,7 +1143,6 @@ export default function WhatsAppChatView({ initialProjectId = null }) {
                               borderRadius: "50%",
                               background: "#25d366",
                               display: "inline-block",
-                              boxShadow: "0 0 6px #25d366",
                             }}
                           />
                           <span>online</span>
@@ -1359,7 +1353,6 @@ export default function WhatsAppChatView({ initialProjectId = null }) {
                           height: 8,
                           borderRadius: "50%",
                           background: selectedConversation.isOnline ? "#25d366" : "#8696a0",
-                          boxShadow: selectedConversation.isOnline ? "0 0 6px #25d366" : "none",
                         }}
                       />
                       <span>
