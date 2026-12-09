@@ -7064,6 +7064,13 @@ html[data-theme="light"] .client-font-card {
   box-shadow: 0 10px 26px rgba(8, 36, 23, 0.08);
 }
 
+html[data-theme="light"] .client-panel-grid article,
+html[data-theme="light"] .client-panel-stack article {
+  background: rgba(255, 255, 255, 0.92);
+  border-color: rgba(8, 36, 23, 0.14);
+  box-shadow: 0 10px 26px rgba(8, 36, 23, 0.08);
+}
+
 html[data-theme="light"] .client-dashboard-orb {
   background:
     conic-gradient(#0d2f1d var(--client-progress), rgba(8, 36, 23, 0.10) 0),
