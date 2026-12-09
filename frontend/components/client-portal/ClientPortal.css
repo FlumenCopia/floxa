@@ -397,6 +397,10 @@ html[data-theme="light"] .cp-screen {
   background: rgba(255, 255, 255, 0.08);
 }
 
+.client-welcome-glass .client-gradient-button {
+  padding: 12px 16px 12px 30px;
+}
+
 /* Login 2-Column Section */
 .client-access-stage-wrap {
   width: 100%;
