@@ -7128,6 +7128,14 @@ html[data-theme="light"] .client-dashboard-stage-item:hover {
   background: rgba(8, 36, 23, 0.07);
 }
 
+html[data-theme="light"] .client-profile-stage-rail button:hover:not(.active) strong {
+  color: #071e13;
+}
+
+html[data-theme="light"] .client-profile-stage-rail button:hover:not(.active) span {
+  background: #0d2f1d;
+}
+
 html[data-theme="light"] .client-dashboard-stage-list .active span,
 html[data-theme="light"] .client-profile-stage-rail .active span {
   background: #0d2f1d;
