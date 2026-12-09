@@ -6863,7 +6863,7 @@ html[data-theme="light"] .cp-screen {
 
 html[data-theme="light"] .client-portal-shell:not(:has(.client-welcome-stage))::before,
 html[data-theme="light"] .cp-screen::before {
-  background-image: url("/client-design/Pure%20White%20Luminous%20Glow.png") !important;
+  background-image: url("/client-design/banner-white.jpg") !important;
   opacity: 1 !important;
   filter: contrast(1.06) brightness(0.99) !important;
 }
