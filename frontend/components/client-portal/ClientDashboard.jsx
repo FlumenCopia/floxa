@@ -1678,7 +1678,7 @@ export function ClientDashboard({ project, onNext, onSignOut, onProjectRefresh }
                           Strategic creative themes formulated for your brand posters and marketing collateral.
                         </p>
                       </div>
-                      <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))", gap: "14px" }}>
+                      <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 240px), 1fr))", gap: "14px" }}>
                         {brandDNAReport.poster_concepts.map((concept, idx) => (
                           <div
                             key={idx}
@@ -1797,7 +1797,7 @@ export function ClientDashboard({ project, onNext, onSignOut, onProjectRefresh }
                             Selected Font Directives
                           </h4>
                         </div>
-                        <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))", gap: "12px" }}>
+                        <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 200px), 1fr))", gap: "12px" }}>
                           {typographyDirectives.primary_headline ? (
                             <div
                               style={{

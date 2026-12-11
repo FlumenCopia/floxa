@@ -1627,6 +1627,17 @@
 /* =========================================================================
    RESPONSIVE DESIGN & MOBILE OPTIMIZATIONS
    ========================================================================= */
+@media (max-width: 1100px) and (min-width: 769px) {
+  .wa-sidebar {
+    width: clamp(250px, 34vw, 320px);
+    min-width: 250px;
+  }
+
+  .wa-contact-drawer {
+    width: min(340px, 100%);
+  }
+}
+
 @media (max-width: 768px) {
   .wa-chat-container {
     height: 100%;
@@ -1753,7 +1764,11 @@
   }
 
   .wa-voice-bubble {
-    min-width: 200px;
+    min-width: min(200px, 100%);
+    max-width: 100%;
+  }
+
+  .wa-image-card {
     max-width: 100%;
   }
 
@@ -1939,6 +1954,15 @@ html[data-theme="light"] .wa-drawer-label,
 html[data-theme="light"] .wa-header-icon-btn,
 html[data-theme="light"] .wa-composer-btn {
   color: #466556;
+}
+
+html[data-theme="light"] .wa-mobile-back-btn {
+  color: #082417;
+}
+
+html[data-theme="light"] .wa-mobile-back-btn:hover {
+  background: rgba(8, 36, 23, 0.08);
+  color: #051c12;
 }
 
 html[data-theme="light"] .wa-conv-item {

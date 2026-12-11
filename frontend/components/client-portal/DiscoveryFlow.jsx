@@ -1137,7 +1137,7 @@ export function DiscoveryFlow({
             <strong>{bodyFont || headlineFont}</strong>
             <span className="badge-edit-label">Change</span>
           </button> */}
-          <div style={{ display: "flex", alignItems: "center", gap: "12px" }}>
+          <div style={{ display: "flex", alignItems: "center", justifyContent: "flex-end", flexWrap: "wrap", gap: "8px 10px" }}>
             {!isConsultantMode ? (
               isCurrentStepHelpActive ? (
                 <button
@@ -1168,7 +1168,6 @@ export function DiscoveryFlow({
             <button
               type="button"
               className="client-guide-btn"
-              style={{ marginRight: "8px" }}
               onClick={() => window.dispatchEvent(new CustomEvent("floxa:open_client_intro"))}
               title="View Client Journey Guide"
             >

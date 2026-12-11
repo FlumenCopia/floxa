@@ -205,7 +205,7 @@ export function DiscoveryReview({
           <div className="client-small-logo">
             <img src="/image/FLOXA_log.png" alt="FLOXA" className="client-small-logo-img" />
           </div>
-          <div style={{ display: "flex", alignItems: "center", gap: "12px" }}>
+          <div style={{ display: "flex", alignItems: "center", flexWrap: "wrap", justifyContent: "flex-end", gap: "8px 10px" }}>
             <ThemeToggle compact />
             <div>
               Review & Confirm <span>Before Submit</span>

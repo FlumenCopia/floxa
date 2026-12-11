@@ -1333,13 +1333,23 @@ html[data-theme="light"] .cp-screen {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px 14px;
   margin-bottom: 24px;
+}
+
+.client-discovery-topbar .client-small-logo {
+  margin-bottom: 0;
+  flex-shrink: 0;
 }
 
 .client-discovery-topbar>div:last-child {
   display: flex;
   align-items: center;
-  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px 10px;
+  max-width: 100%;
   padding: 6px 0;
   border: none;
   outline: none;
@@ -2300,7 +2310,8 @@ html[data-theme="light"] .cp-screen {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 20px;
+  flex-wrap: wrap;
+  gap: 14px 20px;
   width: 100%;
   margin-bottom: 26px;
   padding-bottom: 18px;
@@ -2612,7 +2623,7 @@ html[data-theme="light"] .cp-screen {
     overflow: visible;
     height: auto !important;
     max-height: none !important;
-    padding: clamp(20px, 3.8vw, 36px);
+    padding: clamp(20px, 3.8vw, 36px) clamp(20px, 3.8vw, 36px) 92px;
     width: 100% !important;
   }
 
@@ -2633,7 +2644,7 @@ html[data-theme="light"] .cp-screen {
     overflow: visible;
     border-right: none !important;
     border-bottom: none !important;
-    padding: clamp(28px, 4.5vw, 52px) clamp(20px, 4vw, 44px);
+    padding: clamp(28px, 4.5vw, 52px) clamp(20px, 4vw, 44px) 92px;
     width: 100% !important;
   }
 
@@ -2643,7 +2654,7 @@ html[data-theme="light"] .cp-screen {
     overflow: visible;
     border-right: none;
     border-bottom: 1px solid rgba(137, 172, 160, 0.08);
-    padding: clamp(24px, 4vw, 44px) clamp(18px, 3.5vw, 36px);
+    padding: clamp(24px, 4vw, 44px) clamp(18px, 3.5vw, 36px) 92px;
   }
 
   .client-discovery-preview {
@@ -2908,7 +2919,7 @@ html[data-theme="light"] .cp-screen {
   }
 
   .client-dashboard-content-section {
-    padding: 14px 10px !important;
+    padding: 14px 10px 88px !important;
   }
 
   .client-discovery-detail-item {
@@ -2919,8 +2930,26 @@ html[data-theme="light"] .cp-screen {
     font-size: clamp(18px, 5vw, 22px);
   }
 
+  .client-profile-top-bar {
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+  }
+
+  .client-profile-top-bar .client-small-logo-img,
+  .client-discovery-topbar .client-small-logo-img {
+    height: 18px;
+    max-width: 96px;
+  }
+
+  .client-guide-btn {
+    padding: 5px 10px;
+    font-size: 11px;
+    white-space: nowrap;
+  }
+
   .client-profile-form-panel {
-    padding: 24px 14px;
+    padding: 20px 14px 88px;
   }
 
   .client-profile-form-panel h1 {
@@ -4298,7 +4327,7 @@ html[data-theme="light"] .cp-screen {
   }
 
   .client-review-grid {
-    grid-template-columns: minmax(240px, 0.8fr) minmax(320px, 1.2fr);
+    grid-template-columns: 1fr;
     gap: 14px;
   }
 
@@ -4362,6 +4391,10 @@ html[data-theme="light"] .cp-screen {
     padding: 11px 26px;
     font-size: 14px;
     gap: 10px;
+  }
+
+  .client-welcome-glass .client-gradient-button {
+    padding: 10px 14px 10px 24px;
   }
 
   .client-button-arrow {
@@ -7270,6 +7303,33 @@ html[data-theme="light"] .client-offcanvas-toggle-btn:hover svg {
     border-color: rgba(8, 36, 23, 0.18);
     background: rgba(8, 36, 23, 0.06);
     color: #082417;
+  }
+
+  html[data-theme="light"] .client-profile-stage-rail strong,
+  html[data-theme="light"] .client-rail-stage-btn strong {
+    color: #466556 !important;
+  }
+
+  html[data-theme="light"] .client-profile-stage-rail span,
+  html[data-theme="light"] .client-rail-stage-btn span {
+    background: rgba(8, 36, 23, 0.22) !important;
+  }
+
+  html[data-theme="light"] .client-profile-stage-rail .active,
+  html[data-theme="light"] .client-rail-stage-btn.active {
+    background: rgba(13, 47, 29, 0.08) !important;
+  }
+
+  html[data-theme="light"] .client-profile-stage-rail .active strong,
+  html[data-theme="light"] .client-rail-stage-btn.active strong {
+    color: #0d2f1d !important;
+    text-shadow: none !important;
+  }
+
+  html[data-theme="light"] .client-profile-stage-rail .active span,
+  html[data-theme="light"] .client-rail-stage-btn.active span {
+    background: #0d2f1d !important;
+    box-shadow: 0 0 8px rgba(13, 47, 29, 0.28) !important;
   }
 }
 
